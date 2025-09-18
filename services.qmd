@@ -1,128 +1,103 @@
 ---
-title: "Services – Sarah Grace Studio"
+title: "Programs – Sarah Grace Foundation"
 format: html
 ---
 
-<nav class="navbar">
-  <div class="brand">
-    <img src="logo.png" alt="Sarah Grace Studio mark" class="navbar-logo">
-    Sarah Grace Studio
+```{=html}
+<nav class="top-nav">
+  <div class="brand">Sarah Grace Foundation</div>
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Programs</a>
+    <a href="contact.html">Contact</a>
   </div>
-  <ul>
-    <li><a href="index.html">Home</a></li>
-    <li><a href="about.html">About</a></li>
-    <li><a href="services.html">Services</a></li>
-    <li><a href="contact.html">Contact</a></li>
-  </ul>
 </nav>
 
 <main>
-
-<section class="section hero-section visible">
-  <div class="page-hero panel">
-    <p class="eyebrow">Offerings</p>
-    <h1>Services designed for luminous brands</h1>
-    <p>
-      Placeholder content outlines the spirit of the service suite. Soon this will expand into a
-      thoughtful introduction that leads visitors into the details below.
-    </p>
-  </div>
-</section>
-
-<section class="section">
-  <div class="section-heading">
-    <p class="eyebrow">Signature experiences</p>
-    <h2 class="section-title">Choose the pathway that fits best</h2>
-    <p class="section-description">
-      Each card is a placeholder for now. Replace the headings, descriptions, and bullet points with
-      real offerings once packages and pricing are finalized.
-    </p>
-  </div>
-
-  <div class="feature-grid">
-    <article class="feature-card">
-      <h3>Full website experience</h3>
-      <p>A comprehensive engagement for brands seeking a complete refresh from concept to celebration.</p>
-      <ul class="chevron-list">
-        <li>Discovery, copy, design, and development in one seamless flow.</li>
-        <li>Launch support with champagne-ready assets.</li>
-      </ul>
-    </article>
-
-    <article class="feature-card">
-      <h3>Brand identity suite</h3>
-      <p>A placeholder description for the visual and verbal foundations that bring a brand to life.</p>
-      <ul class="chevron-list">
-        <li>Logo explorations, color palettes, type systems, and collateral.</li>
-        <li>Guidelines for staying consistent while leaving room to play.</li>
-      </ul>
-    </article>
-
-    <article class="feature-card">
-      <h3>Day of creative support</h3>
-      <p>A condensed service for clients who need focused attention on a single priority.</p>
-      <ul class="chevron-list">
-        <li>Perfect for refreshes, sales pages, and polished presentation decks.</li>
-        <li>Includes a prep session so the day flows with ease.</li>
-      </ul>
-    </article>
-  </div>
-</section>
-
-<section class="section">
-  <div class="two-column panel">
-    <div>
-      <p class="eyebrow">Process snapshot</p>
-      <h2 class="section-title">What working together can look like</h2>
-      <p>
-        A placeholder overview lays out the cadence of a project. Swap these paragraphs for the real
-        roadmap once timelines and touchpoints are set.
-      </p>
-      <p>
-        This structure keeps things grounded: one column for narrative, the other for a step-by-step
-        visual. Feel free to adapt the layout as the service suite evolves.
-      </p>
+  <section class="section hero visible">
+    <div class="hero-text">
+      <p class="hero-kicker">Programs</p>
+      <h1 class="hero-title">Blueprints for care, courage, and collective joy.</h1>
+      <p class="lead">Placeholder copy outlines the heart of our programming catalogue. Soon it will detail flagships, partnerships, and pathways for donors and participants alike.</p>
     </div>
-    <div class="memory-card">
-      <p class="memory-heading">Milestones at a glance</p>
-      <ol class="timeline-list">
-        <li>
-          <span class="timeline-label">Intention setting</span>
-          <p>Define goals, audiences, and desired feelings.</p>
-        </li>
-        <li>
-          <span class="timeline-label">Design immersion</span>
-          <p>Translate strategy into sketches, moodboards, and refined concepts.</p>
-        </li>
-        <li>
-          <span class="timeline-label">Craft & build</span>
-          <p>Shape copy, visuals, and interactive details into a cohesive experience.</p>
-        </li>
-        <li>
-          <span class="timeline-label">Launch & nurture</span>
-          <p>Celebrate the reveal and keep things glowing with gentle support.</p>
-        </li>
-      </ol>
-    </div>
-  </div>
-</section>
+    <aside class="hero-summary">
+      <h3>Program pillars</h3>
+      <ul class="highlight-list">
+        <li>Healing-centered services with culturally-grounded practitioners.</li>
+        <li>Creative labs that invite exploration and intergenerational learning.</li>
+        <li>Education supports that nurture confidence, literacy, and leadership.</li>
+      </ul>
+    </aside>
+  </section>
 
-<section class="section">
-  <div class="cta-panel panel">
-    <h2 class="section-title">Ready when you are</h2>
-    <p>
-      Use this placeholder call-to-action to invite inquiries or share next steps. When everything is
-      finalized, include booking links, timelines, or FAQs here.
-    </p>
-    <div class="hero-actions">
-      <a class="button" href="contact.html">Share your ideas</a>
-      <a class="button button-ghost" href="about.html">Learn about the studio</a>
+  <section class="section">
+    <div class="section-heading">
+      <p class="kicker">Flagship offerings</p>
+      <h2>Choose the pathway that resonates.</h2>
+      <p>These program cards currently hold placeholders. Replace them with real descriptions, schedules, and outcomes when the offerings are finalized.</p>
     </div>
-  </div>
-</section>
+    <div class="foundation-grid">
+      <article class="foundation-card">
+        <h3>Thrive Fellowship</h3>
+        <p>A multi-month journey providing mentorship, mental health resources, and creative expression workshops for young adults.</p>
+      </article>
+      <article class="foundation-card">
+        <h3>Roots &amp; Wings Labs</h3>
+        <p>Pop-up studios blending art, storytelling, and technology to celebrate local narratives and preserve cultural memory.</p>
+      </article>
+      <article class="foundation-card">
+        <h3>Whole Family Wellness</h3>
+        <p>Community-based support circles centred on nutrition, movement, childcare, and access to trusted care providers.</p>
+      </article>
+    </div>
+  </section>
 
+  <section class="section">
+    <div class="story-frame">
+      <div class="story-copy">
+        <div class="section-heading">
+          <p class="kicker">How it works</p>
+          <h2>A gentle arc from first hello to ongoing partnership.</h2>
+        </div>
+        <p>This placeholder roadmap explains how participants engage with the Foundation. Swap it for real timelines, orientation steps, and support touchpoints.</p>
+        <ul class="highlight-list">
+          <li>Warm introduction call to understand needs and hopes.</li>
+          <li>Cohort matching and resource sharing tailored to each story.</li>
+          <li>Celebration gatherings that honour growth and invite the next chapter.</li>
+        </ul>
+      </div>
+      <aside class="stat-card">
+        <h3>Planning details</h3>
+        <ul class="stat-list">
+          <li>
+            <span class="stat-label">Application window</span>
+            <span class="stat-value">Opens soon</span>
+          </li>
+          <li>
+            <span class="stat-label">Focus cities</span>
+            <span class="stat-value">TBD</span>
+          </li>
+          <li>
+            <span class="stat-label">Support network</span>
+            <span class="stat-value">Growing</span>
+          </li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="cta-card">
+      <h2>Interested in co-creating a program?</h2>
+      <p>Use this placeholder copy to invite collaborations with nonprofits, educators, and wellness practitioners. Update it when partnership criteria are defined.</p>
+      <div class="hero-actions">
+        <a class="primary-btn" href="contact.html">Submit a proposal</a>
+        <a class="ghost-btn" href="about.html">Discover our ethos</a>
+      </div>
+    </div>
+  </section>
 </main>
 
-<footer>
-  © 2025 Sarah Grace Studio. Crafted with heart and intentionality.
-</footer>
+<footer>© 2025 Sarah Grace Foundation. All placeholder content.</footer>
+```

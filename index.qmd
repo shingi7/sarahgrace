@@ -3,157 +3,115 @@ title: ""
 format: html
 ---
 
-<nav class="navbar">
-  <div class="brand">
-    <img src="logo.png" alt="Sarah Grace Studio mark" class="navbar-logo">
-    Sarah Grace Studio
+```{=html}
+<nav class="top-nav">
+  <div class="brand">Sarah Grace Foundation</div>
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Programs</a>
+    <a href="contact.html">Contact</a>
   </div>
-  <ul>
-    <li><a href="index.html">Home</a></li>
-    <li><a href="about.html">About</a></li>
-    <li><a href="services.html">Services</a></li>
-    <li><a href="contact.html">Contact</a></li>
-  </ul>
 </nav>
 
 <main>
-
-<section class="section hero-section visible">
-  <div class="hero-inner panel">
-    <div class="hero-content">
-      <p class="eyebrow">Digital artistry with a human touch</p>
-      <h1>Graceful online homes for heartfelt brands</h1>
-      <p class="hero-description">
-        Placeholder copy lives here for now. Imagine a warm welcome that introduces the studio,
-        hints at the signature experience, and invites visitors to settle in. We will weave the
-        real narrative once visuals and voice are ready.
-      </p>
+  <section class="section hero visible">
+    <div class="hero-text">
+      <p class="hero-kicker">Philanthropy in motion</p>
+      <h1 class="hero-title">Holding space for healing, dignity, and joyful futures.</h1>
+      <p class="lead">This placeholder copy will soon share the Foundation story. For now, imagine a warm welcome that invites visitors to learn, to gather, and to support communities through compassionate action.</p>
       <div class="hero-actions">
-        <a class="button" href="contact.html">Plan a project</a>
-        <a class="button button-ghost" href="services.html">Browse services</a>
+        <a class="primary-btn" href="contact.html">Partner with us</a>
+        <a class="ghost-btn" href="services.html">Explore programs</a>
       </div>
-      <div class="hero-note">Now scheduling dreamy launches for late-summer 2025.</div>
     </div>
-    <div class="hero-aside">
-      <div class="mood-card surface-card">
-        <p class="eyebrow">Studio essence</p>
-        <h3 class="mood-title">Softly spoken, beautifully built</h3>
-        <ul class="mood-list">
-          <li>Airy palettes with glimmers of champagne gold.</li>
-          <li>Thoughtful touchpoints that make clients feel seen.</li>
-          <li>Technology that disappears behind effortless elegance.</li>
+    <aside class="hero-summary">
+      <h3>At a glance</h3>
+      <ul class="highlight-list">
+        <li>Initiatives centred on education, wellness, and creative expression.</li>
+        <li>Collaborations with local leaders to amplify existing brilliance.</li>
+        <li>Transparency, kindness, and accountability woven through every decision.</li>
+      </ul>
+    </aside>
+  </section>
+
+  <section class="section">
+    <div class="section-heading">
+      <p class="kicker">How we show up</p>
+      <h2>Rooted in care, designed for sustainable impact.</h2>
+      <p>Real narratives will arrive soon. Until then, this text placeholder gently outlines the pillars that will anchor the Foundation’s work—thoughtful stewardship, community trust, and imaginative problem-solving.</p>
+    </div>
+    <div class="foundation-grid">
+      <article class="foundation-card">
+        <h3>Community trusts</h3>
+        <p>Seed funding and micro-grants that honour lived experience and help local leaders meet pressing needs with agility.</p>
+      </article>
+      <article class="foundation-card">
+        <h3>Creative sanctuaries</h3>
+        <p>Residencies, workshops, and spaces for expression where healing, culture, and storytelling can flourish.</p>
+      </article>
+      <article class="foundation-card">
+        <h3>Wellness coalitions</h3>
+        <p>Cross-disciplinary partnerships that blend mental health support, nutrition, and joyful movement for every generation.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="story-frame">
+      <div class="story-copy">
+        <div class="section-heading">
+          <p class="kicker">The why</p>
+          <h2>Everything we do is guided by the people we serve.</h2>
+        </div>
+        <p>These paragraphs are placeholders for the founding narrative. Picture vivid glimpses into community gatherings, a timeline of milestones, and reflections from families whose lives have been touched.</p>
+        <p>When the final storytelling is ready, we will weave in outcomes, photographs, and tangible measures of change. For now, we simply hold the space.</p>
+        <ul class="pill-list">
+          <li>Healing</li>
+          <li>Education</li>
+          <li>Creative voice</li>
+          <li>Intergenerational care</li>
         </ul>
       </div>
+      <aside class="stat-card">
+        <h3>Impact snapshot</h3>
+        <ul class="stat-list">
+          <li>
+            <span class="stat-label">Communities envisioned</span>
+            <span class="stat-value">000</span>
+          </li>
+          <li>
+            <span class="stat-label">Programs in planning</span>
+            <span class="stat-value">00</span>
+          </li>
+          <li>
+            <span class="stat-label">Stories to share</span>
+            <span class="stat-value">∞</span>
+          </li>
+        </ul>
+      </aside>
     </div>
-  </div>
-</section>
+  </section>
 
-<section class="section">
-  <div class="section-heading">
-    <p class="eyebrow">Inside the studio</p>
-    <h2 class="section-title">A calm space for modern storytelling</h2>
-    <p class="section-description">
-      This placeholder blurb will eventually paint a picture of the creative process, the vision,
-      and the way each collaboration unfolds. For now, it simply holds the space so layout,
-      typography, and rhythm can be reviewed.
-    </p>
-  </div>
-
-  <div class="feature-grid">
-    <article class="feature-card">
-      <h3>Signature website journeys</h3>
-      <p>Room for a paragraph describing the flagship offer and the kind of transformations it brings.</p>
-      <ul class="chevron-list">
-        <li>Discovery conversations rooted in curiosity.</li>
-        <li>Design mockups that glow with soft, timeless details.</li>
-      </ul>
-    </article>
-
-    <article class="feature-card">
-      <h3>Brand storytelling suites</h3>
-      <p>Placeholder wording for a service bundle that blends copy, visuals, and strategy.</p>
-      <ul class="chevron-list">
-        <li>Core narrative pillars crafted with heart.</li>
-        <li>Launch collateral ready for celebrations and reveals.</li>
-      </ul>
-    </article>
-
-    <article class="feature-card">
-      <h3>Ongoing creative care</h3>
-      <p>Future content will speak to retainers, refreshes, and long-term partnership opportunities.</p>
-      <ul class="chevron-list">
-        <li>Seasonal touch-ups to keep everything luminous.</li>
-        <li>Priority access for thoughtful enhancements.</li>
-      </ul>
-    </article>
-  </div>
-</section>
-
-<section class="section">
-  <div class="story-layout panel">
-    <div class="story-copy">
-      <p class="eyebrow">How it feels</p>
-      <h2 class="section-title">Every detail considered with care</h2>
-      <p>
-        Placeholder paragraphs will one day share the studio philosophy and what it means to work
-        together. Expect mentions of collaborative mood boards, personal check-ins, and the way
-        timelines stay gentle yet intentional.
-      </p>
-      <p>
-        Until the real voice arrives, this copy simply balances the layout and ensures every element
-        has room to breathe. Adjustments can be made once photography, messaging, and case studies are ready.
-      </p>
+  <section class="section">
+    <div class="quote-card">
+      <div class="mark">“</div>
+      <blockquote>Here we will include a future testimonial or a guiding quote that speaks to the heart of the Foundation.</blockquote>
+      <cite>Placeholder affirmation</cite>
     </div>
-    <div class="story-side">
-      <div class="memory-card">
-        <p class="memory-heading">Sample project flow</p>
-        <ol class="timeline-list">
-          <li>
-            <span class="timeline-label">Welcome call</span>
-            <p>A short description placeholder that introduces how the relationship begins.</p>
-          </li>
-          <li>
-            <span class="timeline-label">Concept sketches</span>
-            <p>Notes on collaborative mood boards, inspiration sharing, and early approvals.</p>
-          </li>
-          <li>
-            <span class="timeline-label">Design & build</span>
-            <p>Language will highlight craftsmanship, refinement, and the joy of seeing pages take shape.</p>
-          </li>
-          <li>
-            <span class="timeline-label">Launch celebration</span>
-            <p>Placeholder text for the reveal moment and thoughtful post-launch support.</p>
-          </li>
-        </ol>
+  </section>
+
+  <section class="section">
+    <div class="cta-card">
+      <h2>Let’s build brighter possibilities together.</h2>
+      <p>Use this invitation to highlight upcoming campaigns, share volunteer opportunities, or celebrate new partnerships. Update it once timelines and stories are ready.</p>
+      <div class="hero-actions">
+        <a class="primary-btn" href="contact.html">Start a conversation</a>
+        <a class="ghost-btn" href="about.html">Learn about us</a>
       </div>
     </div>
-  </div>
-</section>
-
-<section class="section">
-  <div class="quote-panel panel">
-    <p class="quote-mark">“</p>
-    <p class="quote-text">Here we will share a heartfelt reflection from a future client or collaborator.</p>
-    <p class="quote-credit">Future kind words</p>
-  </div>
-</section>
-
-<section class="section">
-  <div class="cta-panel panel">
-    <h2 class="section-title">Let’s bring your next chapter to life</h2>
-    <p>
-      A simple invitation placeholder encourages visitors to connect. When final messaging is ready,
-      this space can spotlight availability, timelines, or special notes from the studio founder.
-    </p>
-    <div class="hero-actions">
-      <a class="button" href="contact.html">Request a consultation</a>
-      <a class="button button-ghost" href="about.html">Meet the studio</a>
-    </div>
-  </div>
-</section>
-
+  </section>
 </main>
 
-<footer>
-  © 2025 Sarah Grace Studio. Crafted with heart and intentionality.
-</footer>
+<footer>© 2025 Sarah Grace Foundation. All placeholder content.</footer>
+```

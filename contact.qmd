@@ -1,78 +1,74 @@
 ---
-title: "Contact – Sarah Grace Studio"
+title: "Contact – Sarah Grace Foundation"
 format: html
 ---
 
-<nav class="navbar">
-  <div class="brand">
-    <img src="logo.png" alt="Sarah Grace Studio mark" class="navbar-logo">
-    Sarah Grace Studio
+```{=html}
+<nav class="top-nav">
+  <div class="brand">Sarah Grace Foundation</div>
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Programs</a>
+    <a href="contact.html">Contact</a>
   </div>
-  <ul>
-    <li><a href="index.html">Home</a></li>
-    <li><a href="about.html">About</a></li>
-    <li><a href="services.html">Services</a></li>
-    <li><a href="contact.html">Contact</a></li>
-  </ul>
 </nav>
 
 <main>
-
-<section class="section hero-section visible">
-  <div class="page-hero panel">
-    <p class="eyebrow">Connect</p>
-    <h1>Let’s begin something beautiful</h1>
-    <p>
-      This placeholder introduction sets a welcoming tone for inquiries. Soon it will include the
-      studio’s response time, preferred collaboration details, and any other helpful notes.
-    </p>
-  </div>
-</section>
-
-<section class="section">
-  <div class="contact-layout panel">
-    <div class="contact-details">
-      <h2 class="section-title">Ways to get in touch</h2>
-      <p>
-        Replace these lines with real contact information, office hours, or calendar links. Share how
-        you love to collaborate and the kind of projects that make your heart light up.
-      </p>
-      <ul class="chevron-list">
-        <li>Email: hello@sarahgracestudio.com (placeholder)</li>
-        <li>Office hours: Tuesday – Thursday, 10am to 4pm (placeholder)</li>
-        <li>Project fit: bespoke websites, heartfelt branding, thoughtful digital launches</li>
+  <section class="section hero visible">
+    <div class="hero-text">
+      <p class="hero-kicker">Connect</p>
+      <h1 class="hero-title">We would love to hear from you.</h1>
+      <p class="lead">This placeholder introduction will become the heart of your contact page. Mention response times, collaboration preferences, or the kinds of stories you hope to receive.</p>
+      <div class="hero-actions">
+        <a class="primary-btn" href="mailto:hello@sarahgracefoundation.org">Email the team</a>
+        <a class="ghost-btn" href="services.html">View programs</a>
+      </div>
+    </div>
+    <aside class="hero-summary">
+      <h3>Reach out</h3>
+      <ul class="highlight-list">
+        <li>Email: hello@sarahgracefoundation.org (placeholder).</li>
+        <li>Media &amp; partnerships: press@sarahgracefoundation.org (placeholder).</li>
+        <li>Office hours: Tuesday – Thursday, 10am to 4pm CST (placeholder).</li>
       </ul>
-    </div>
-    <div class="contact-card">
-      <form id="contact-form" action="https://formspree.io/f/mwpqavvz" method="POST">
-        <input type="text" name="name" placeholder="Your name" required>
-        <input type="email" name="email" placeholder="Your email" required>
-        <textarea name="message" rows="5" placeholder="Tell us about your vision" required></textarea>
-        <input type="hidden" name="subject" value="New message from Sarah Grace Studio">
-        <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
-        <button type="submit" class="button">Send message</button>
-        <p id="form-status" class="form-status" aria-live="polite"></p>
-      </form>
-    </div>
-  </div>
-</section>
+    </aside>
+  </section>
 
-<section class="section">
-  <div class="cta-panel panel">
-    <h2 class="section-title">Prefer a slower introduction?</h2>
-    <p>
-      This space can highlight newsletters, social platforms, or upcoming events. For now, it simply
-      provides balance to the page until the final connection points are ready.
-    </p>
-    <div class="hero-actions">
-      <a class="button" href="mailto:hello@sarahgracestudio.com">Email the studio</a>
-      <a class="button button-ghost" href="about.html">Meet the founder</a>
+  <section class="section">
+    <div class="contact-layout">
+      <div class="contact-details">
+        <div class="section-heading">
+          <p class="kicker">Share your note</p>
+          <h2>Let us know how we can support you.</h2>
+        </div>
+        <p>Swap this placeholder text for guidance on submitting requests, volunteering, or hosting collaborative events. Feel free to include alternate languages or accessibility details.</p>
+      </div>
+      <div class="contact-card">
+        <form id="contact-form" action="https://formspree.io/f/mwpqavvz" method="POST">
+          <input type="text" name="name" placeholder="Your name" required>
+          <input type="email" name="email" placeholder="Your email" required>
+          <textarea name="message" rows="5" placeholder="Share your message" required></textarea>
+          <input type="hidden" name="subject" value="New message from Sarah Grace Foundation">
+          <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+          <button type="submit" class="primary-btn">Send message</button>
+          <p id="form-status" class="form-status" aria-live="polite"></p>
+        </form>
+      </div>
     </div>
-  </div>
-</section>
+  </section>
 
+  <section class="section">
+    <div class="cta-card">
+      <h2>Prefer to stay in the loop quietly?</h2>
+      <p>Reserve this space for newsletter sign-ups, upcoming gatherings, or social platforms. Update the copy once the communications plan is ready.</p>
+      <div class="hero-actions">
+        <a class="ghost-btn" href="about.html">Read our story</a>
+        <a class="primary-btn" href="mailto:hello@sarahgracefoundation.org">Say hello</a>
+      </div>
+    </div>
+  </section>
 </main>
 
-<footer>
-  © 2025 Sarah Grace Studio. Crafted with heart and intentionality.
-</footer>
+<footer>© 2025 Sarah Grace Foundation. All placeholder content.</footer>
+```
