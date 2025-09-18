@@ -12,15 +12,15 @@ document.addEventListener('DOMContentLoaded', () => {
     let scrollDelta = 0;
 
     const createFlake = () => {
-      const size = (Math.random() * 1.4 + 0.6) * dpr;
+      const size = (Math.random() * 1.8 + 0.9) * dpr;
       return {
         x: Math.random() * canvas.width,
         y: Math.random() * canvas.height,
         size,
-        baseAlpha: 0.15 + Math.random() * 0.25,
-        speedX: (Math.random() - 0.5) * 0.35,
-        speedY: 0.12 + Math.random() * 0.25,
-        drift: (Math.random() - 0.5) * 0.65
+        baseAlpha: 0.32 + Math.random() * 0.28,
+        speedX: (Math.random() - 0.5) * 0.4,
+        speedY: 0.16 + Math.random() * 0.32,
+        drift: (Math.random() - 0.5) * 0.7
       };
     };
 
@@ -35,7 +35,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
       flakes.length = 0;
       const area = width * height;
-      const desired = Math.min(160, Math.round(area / 11000));
+      const desired = Math.min(220, Math.round(area / 8500));
       for (let i = 0; i < desired; i += 1) {
         flakes.push(createFlake());
       }
@@ -68,11 +68,11 @@ document.addEventListener('DOMContentLoaded', () => {
         if (flake.y > canvas.height + 20 * dpr) flake.y = -20 * dpr;
         if (flake.y < -20 * dpr) flake.y = canvas.height + 20 * dpr;
 
-        const radius = flake.size * 3.2;
+        const radius = flake.size * 4;
         const gradient = context.createRadialGradient(flake.x, flake.y, 0, flake.x, flake.y, radius);
-        gradient.addColorStop(0, `rgba(243, 217, 155, ${flake.baseAlpha})`);
-        gradient.addColorStop(0.6, `rgba(216, 185, 116, ${flake.baseAlpha * 0.6})`);
-        gradient.addColorStop(1, 'rgba(216, 185, 116, 0)');
+        gradient.addColorStop(0, `rgba(252, 234, 170, ${flake.baseAlpha})`);
+        gradient.addColorStop(0.45, `rgba(228, 199, 119, ${flake.baseAlpha * 0.75})`);
+        gradient.addColorStop(1, 'rgba(212, 183, 104, 0)');
 
         context.fillStyle = gradient;
         context.beginPath();

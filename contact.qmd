@@ -7,11 +7,16 @@ format: html
 <canvas id="sparkle-canvas" class="sparkle-canvas"></canvas>
 <nav class="top-nav">
   <div class="brand">Sarah Grace Foundation</div>
-  <div class="nav-links">
-    <a href="index.html">Home</a>
-    <a href="about.html">About</a>
-    <a href="services.html">Programs</a>
-    <a href="contact.html">Contact</a>
+  <div class="nav-right">
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Programs</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="nav-logo-wrapper">
+      <img src="logo.png" alt="Sarah Grace Foundation emblem" class="nav-logo">
+    </div>
   </div>
 </nav>
 
@@ -19,11 +24,11 @@ format: html
   <section class="section hero visible">
     <div class="hero-text">
       <p class="hero-kicker">Connect</p>
-      <h1 class="hero-title">We would love to hear from you.</h1>
-      <p class="lead">This placeholder introduction will become the heart of your contact page. Mention response times, collaboration preferences, or the kinds of stories you hope to receive.</p>
+      <h1 class="hero-title">Join us as a legacy builder.</h1>
+      <p class="lead">If your heart beats for restoration, opportunity, and legacy, we would love to hear from you. Let’s design solutions that raise a generation together.</p>
       <div class="hero-actions">
         <a class="primary-btn" href="mailto:hello@sarahgracefoundation.org">Email the team</a>
-        <a class="ghost-btn" href="services.html">View programs</a>
+        <a class="ghost-btn" href="services.html">Explore programs</a>
       </div>
     </div>
     <aside class="hero-summary">
@@ -31,7 +36,7 @@ format: html
       <ul class="highlight-list">
         <li>Email: hello@sarahgracefoundation.org (placeholder).</li>
         <li>Media &amp; partnerships: press@sarahgracefoundation.org (placeholder).</li>
-        <li>Office hours: Tuesday – Thursday, 10am to 4pm CST (placeholder).</li>
+        <li>Office hours: Tuesday – Thursday, 10am to 4pm CAT (placeholder).</li>
       </ul>
     </aside>
   </section>
@@ -41,9 +46,10 @@ format: html
       <div class="contact-details">
         <div class="section-heading">
           <p class="kicker">Share your note</p>
-          <h2>Let us know how we can support you.</h2>
+          <h2>Tell us how you would like to walk with us.</h2>
         </div>
-        <p>Swap this placeholder text for guidance on submitting requests, volunteering, or hosting collaborative events. Feel free to include alternate languages or accessibility details.</p>
+        <p>Whether you represent a business, a church, a school, or simply yourself, we are ready to co-create pathways that restore dignity. Introduce your vision, ask a question, or request a conversation—we will respond with care.</p>
+        <p>We are not simply looking for sponsors. We are calling on legacy builders ready to turn compassion into action.</p>
       </div>
       <div class="contact-card">
         <form id="contact-form" action="https://formspree.io/f/mwpqavvz" method="POST">
@@ -61,15 +67,15 @@ format: html
 
   <section class="section">
     <div class="cta-card">
-      <h2>Prefer to stay in the loop quietly?</h2>
-      <p>Reserve this space for newsletter sign-ups, upcoming gatherings, or social platforms. Update the copy once the communications plan is ready.</p>
+      <h2>Rooted in purpose. Built to rise.</h2>
+      <p>Let’s build a generation together—one life, one story, one breakthrough at a time.</p>
       <div class="hero-actions">
-        <a class="ghost-btn" href="about.html">Read our story</a>
-        <a class="primary-btn" href="mailto:hello@sarahgracefoundation.org">Say hello</a>
+        <a class="ghost-btn" href="about.html">Learn our story</a>
+        <a class="primary-btn" href="mailto:hello@sarahgracefoundation.org">Start the conversation</a>
       </div>
     </div>
   </section>
 </main>
 
-<footer>© 2025 Sarah Grace Foundation. All placeholder content.</footer>
+<footer>© 2025 Sarah Grace Foundation. Rooted in Purpose. Built to Rise.</footer>
 ```
