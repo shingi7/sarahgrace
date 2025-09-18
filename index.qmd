@@ -1,0 +1,159 @@
+---
+title: ""
+format: html
+---
+
+<nav class="navbar">
+  <div class="brand">
+    <img src="logo.png" alt="Sarah Grace Studio mark" class="navbar-logo">
+    Sarah Grace Studio
+  </div>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</nav>
+
+<main>
+
+<section class="section hero-section visible">
+  <div class="hero-inner panel">
+    <div class="hero-content">
+      <p class="eyebrow">Digital artistry with a human touch</p>
+      <h1>Graceful online homes for heartfelt brands</h1>
+      <p class="hero-description">
+        Placeholder copy lives here for now. Imagine a warm welcome that introduces the studio,
+        hints at the signature experience, and invites visitors to settle in. We will weave the
+        real narrative once visuals and voice are ready.
+      </p>
+      <div class="hero-actions">
+        <a class="button" href="contact.html">Plan a project</a>
+        <a class="button button-ghost" href="services.html">Browse services</a>
+      </div>
+      <div class="hero-note">Now scheduling dreamy launches for late-summer 2025.</div>
+    </div>
+    <div class="hero-aside">
+      <div class="mood-card surface-card">
+        <p class="eyebrow">Studio essence</p>
+        <h3 class="mood-title">Softly spoken, beautifully built</h3>
+        <ul class="mood-list">
+          <li>Airy palettes with glimmers of champagne gold.</li>
+          <li>Thoughtful touchpoints that make clients feel seen.</li>
+          <li>Technology that disappears behind effortless elegance.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-heading">
+    <p class="eyebrow">Inside the studio</p>
+    <h2 class="section-title">A calm space for modern storytelling</h2>
+    <p class="section-description">
+      This placeholder blurb will eventually paint a picture of the creative process, the vision,
+      and the way each collaboration unfolds. For now, it simply holds the space so layout,
+      typography, and rhythm can be reviewed.
+    </p>
+  </div>
+
+  <div class="feature-grid">
+    <article class="feature-card">
+      <h3>Signature website journeys</h3>
+      <p>Room for a paragraph describing the flagship offer and the kind of transformations it brings.</p>
+      <ul class="chevron-list">
+        <li>Discovery conversations rooted in curiosity.</li>
+        <li>Design mockups that glow with soft, timeless details.</li>
+      </ul>
+    </article>
+
+    <article class="feature-card">
+      <h3>Brand storytelling suites</h3>
+      <p>Placeholder wording for a service bundle that blends copy, visuals, and strategy.</p>
+      <ul class="chevron-list">
+        <li>Core narrative pillars crafted with heart.</li>
+        <li>Launch collateral ready for celebrations and reveals.</li>
+      </ul>
+    </article>
+
+    <article class="feature-card">
+      <h3>Ongoing creative care</h3>
+      <p>Future content will speak to retainers, refreshes, and long-term partnership opportunities.</p>
+      <ul class="chevron-list">
+        <li>Seasonal touch-ups to keep everything luminous.</li>
+        <li>Priority access for thoughtful enhancements.</li>
+      </ul>
+    </article>
+  </div>
+</section>
+
+<section class="section">
+  <div class="story-layout panel">
+    <div class="story-copy">
+      <p class="eyebrow">How it feels</p>
+      <h2 class="section-title">Every detail considered with care</h2>
+      <p>
+        Placeholder paragraphs will one day share the studio philosophy and what it means to work
+        together. Expect mentions of collaborative mood boards, personal check-ins, and the way
+        timelines stay gentle yet intentional.
+      </p>
+      <p>
+        Until the real voice arrives, this copy simply balances the layout and ensures every element
+        has room to breathe. Adjustments can be made once photography, messaging, and case studies are ready.
+      </p>
+    </div>
+    <div class="story-side">
+      <div class="memory-card">
+        <p class="memory-heading">Sample project flow</p>
+        <ol class="timeline-list">
+          <li>
+            <span class="timeline-label">Welcome call</span>
+            <p>A short description placeholder that introduces how the relationship begins.</p>
+          </li>
+          <li>
+            <span class="timeline-label">Concept sketches</span>
+            <p>Notes on collaborative mood boards, inspiration sharing, and early approvals.</p>
+          </li>
+          <li>
+            <span class="timeline-label">Design & build</span>
+            <p>Language will highlight craftsmanship, refinement, and the joy of seeing pages take shape.</p>
+          </li>
+          <li>
+            <span class="timeline-label">Launch celebration</span>
+            <p>Placeholder text for the reveal moment and thoughtful post-launch support.</p>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="quote-panel panel">
+    <p class="quote-mark">“</p>
+    <p class="quote-text">Here we will share a heartfelt reflection from a future client or collaborator.</p>
+    <p class="quote-credit">Future kind words</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="cta-panel panel">
+    <h2 class="section-title">Let’s bring your next chapter to life</h2>
+    <p>
+      A simple invitation placeholder encourages visitors to connect. When final messaging is ready,
+      this space can spotlight availability, timelines, or special notes from the studio founder.
+    </p>
+    <div class="hero-actions">
+      <a class="button" href="contact.html">Request a consultation</a>
+      <a class="button button-ghost" href="about.html">Meet the studio</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  © 2025 Sarah Grace Studio. Crafted with heart and intentionality.
+</footer>

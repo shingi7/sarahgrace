@@ -1,0 +1,144 @@
+---
+title: "About – Sarah Grace Studio"
+format: html
+---
+
+<nav class="navbar">
+  <div class="brand">
+    <img src="logo.png" alt="Sarah Grace Studio mark" class="navbar-logo">
+    Sarah Grace Studio
+  </div>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</nav>
+
+<main>
+
+<section class="section hero-section visible">
+  <div class="page-hero panel">
+    <p class="eyebrow">About the studio</p>
+    <h1>Grace notes for every touchpoint</h1>
+    <p>
+      Placeholder words live here for now, holding the space for the founder story, the values,
+      and the deeper mission that will soon unfold. Consider this a gentle bookmark until the true
+      narrative is ready to sing.
+    </p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="two-column panel">
+    <div>
+      <h2 class="section-title">Our approach</h2>
+      <p>
+        This temporary copy explains how the studio balances artistry and strategy. It hints at
+        collaborative workshops, thoughtful research, and the delight that comes from seeing ideas
+        blossom into refined digital experiences.
+      </p>
+      <p>
+        When the final prose arrives, we will weave in the tone of voice, the studio’s origin story,
+        and meaningful milestones. Until then, these sentences simply keep the structure intact.
+      </p>
+    </div>
+    <div class="surface-card">
+      <h3>What guides us</h3>
+      <ul class="chevron-list">
+        <li>Designing with empathy for the people on the other side of the screen.</li>
+        <li>Leaning into timeless color palettes with moments of luminous gold.</li>
+        <li>Blending intuitive technology with a personal, concierge-style process.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-heading">
+    <p class="eyebrow">Studio values</p>
+    <h2 class="section-title">The pillars we return to</h2>
+    <p class="section-description">
+      Each value card is placeholder text that will transform into distinct guiding principles.
+      Feel free to adjust the number of cards once the final positioning is set.
+    </p>
+  </div>
+
+  <div class="value-grid">
+    <article class="value-card">
+      <h3>Warm hospitality</h3>
+      <p>Reserved for a story about how every project begins with listening and gentle discovery.</p>
+    </article>
+    <article class="value-card">
+      <h3>Thoughtful details</h3>
+      <p>A space to celebrate meticulous craftsmanship, layered textures, and intentional pacing.</p>
+    </article>
+    <article class="value-card">
+      <h3>Steady guidance</h3>
+      <p>Placeholder prose about leading clients through launches with calm confidence.</p>
+    </article>
+    <article class="value-card">
+      <h3>Lasting partnerships</h3>
+      <p>This text will someday describe ongoing support and the delight of returning collaborations.</p>
+    </article>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-heading">
+    <p class="eyebrow">Meet the studio</p>
+    <h2 class="section-title">People behind the scenes</h2>
+    <p class="section-description">
+      Use these bio blocks to share the faces, roles, and passions that make the studio glow. For now,
+      the paragraphs keep the placeholders polished and ready for real introductions.
+    </p>
+  </div>
+
+  <div class="bio-grid">
+    <article class="bio-card">
+      <h3>Future Founder Name</h3>
+      <p class="bio-role">Creative Director</p>
+      <p>
+        This spot will hold a graceful biography that touches on training, inspiration, and the
+        path that led to founding Sarah Grace Studio. Until then, it keeps the column structure tidy.
+      </p>
+    </article>
+    <article class="bio-card">
+      <h3>Future Collaborator</h3>
+      <p class="bio-role">Studio Partner</p>
+      <p>
+        Another paragraph placeholder that can be tailored for a trusted designer, strategist, or
+        artist who contributes to the studio’s work.
+      </p>
+    </article>
+    <article class="bio-card">
+      <h3>Creative Support</h3>
+      <p class="bio-role">Special Projects</p>
+      <p>
+        Space reserved for highlighting behind-the-scenes support, from project management to
+        development. Feel free to duplicate or remove cards as the team evolves.
+      </p>
+    </article>
+  </div>
+</section>
+
+<section class="section">
+  <div class="cta-panel panel">
+    <h2 class="section-title">Let’s connect when the time is right</h2>
+    <p>
+      This CTA placeholder invites readers to reach out, book a discovery call, or follow along on
+      future channels. Update it with availability, seasonality, or a personal note when ready.
+    </p>
+    <div class="hero-actions">
+      <a class="button" href="contact.html">Start a conversation</a>
+      <a class="button button-ghost" href="services.html">View services</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  © 2025 Sarah Grace Studio. Crafted with heart and intentionality.
+</footer>

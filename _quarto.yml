@@ -1,0 +1,19 @@
+project:
+  type: website
+  output-dir: docs
+  resources:
+    - styles.css
+    - script.js
+    - assets/after.html
+    - logo.png
+
+website:
+  title: "Sarah Grace Studio"
+  navbar: false
+
+format:
+  html:
+    css: styles.css
+    toc: false
+    include-after-body: assets/after.html
+    page-layout: custom
