@@ -1,9 +1,10 @@
 ---
-title: "Programs – Sarah Grace Foundation"
+title: ""
 format: html
 ---
 
 ```{=html}
+<canvas id="sparkle-canvas" class="sparkle-canvas"></canvas>
 <nav class="top-nav">
   <div class="brand">Sarah Grace Foundation</div>
   <div class="nav-links">
