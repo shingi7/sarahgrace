@@ -6,6 +6,7 @@ project:
     - script.js
     - assets/after.html
     - logo.png
+    - assets/vine-pattern.png
 
 website:
   title: "Sarah Grace Foundation"
