@@ -34,6 +34,13 @@ format: html
     <div>
       <img src="logo.png" alt="Sarah Grace Foundation" class="center-logo" />
     </div>
+    <!-- Floating, softly pulsating word pairs around the page -->
+    <div class="floating-phrases" aria-hidden="true">
+      <span class="phrase phrase-a">Ignite&nbsp;Purpose</span>
+      <span class="phrase phrase-b">Awaken&nbsp;Hope</span>
+      <span class="phrase phrase-c">Empower&nbsp;Lives</span>
+      <span class="phrase phrase-d">Transform&nbsp;Generations</span>
+    </div>
     <a href="about.html" class="scroll-arrow" aria-label="Discover why we exist">
       <span class="arrow-down"></span>
     </a>

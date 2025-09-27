@@ -90,6 +90,7 @@ ul.task-list li input[type="checkbox"] {
     <div class="nav-logo-wrapper">
       <img src="logo.png" alt="Sarah Grace Foundation emblem" class="nav-logo">
     </div>
+    <!-- Persistent wordmark -->
     <div class="nav-brand">The Sarah Grace Foundation</div>
   </div>
   <div class="nav-right">
@@ -103,10 +104,22 @@ ul.task-list li input[type="checkbox"] {
 </nav>
 
 <main><header id="title-block-header" class="quarto-title-block"></header>
-<section id="home" class="section full-section hero centered visible">
-    <!-- Single, enlarged logo centred on the intro screen -->
+  <!--
+    Home section occupies the full viewport and introduces the foundation.
+    A scroll arrow at the bottom guides visitors to the About page, evoking
+    the seamless navigation found on high‑end brand websites.
+  -->
+  <section id="home" class="section full-section hero centered visible">
+    <!-- Centre the logo on its own to create a striking first impression -->
     <div>
-      <img src="logo.png" alt="Sarah Grace Foundation" class="center-logo" />
+      <img src="logo.png" alt="Sarah Grace Foundation" class="center-logo">
+    </div>
+    <!-- Floating, softly pulsating word pairs around the page -->
+    <div class="floating-phrases" aria-hidden="true">
+      <span class="phrase phrase-a">Ignite&nbsp;Purpose</span>
+      <span class="phrase phrase-b">Awaken&nbsp;Hope</span>
+      <span class="phrase phrase-c">Empower&nbsp;Lives</span>
+      <span class="phrase phrase-d">Transform&nbsp;Generations</span>
     </div>
     <a href="about.html" class="scroll-arrow" aria-label="Discover why we exist">
       <span class="arrow-down"></span>

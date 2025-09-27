@@ -1,11 +1,12 @@
 /* Sarah Grace Foundation – olive and gold theme with interactive sparkles */
 /*
-  Import the same upscale fonts used in the Quarto source into the compiled
-  site.  These fonts may not load offline but gracefully fall back to
-  system fonts.  Montserrat provides a crisp sans‑serif for body copy
-  and Playfair Display supplies an elegant serif for headings.
+  Import high‑end fonts from Google.  Montserrat provides a crisp
+  sans‑serif for body copy while Playfair Display lends an elegant
+  serif look to headings.  If the fonts fail to load, the
+  browser falls back to standard system fonts.
 */
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap');
+
 :root {
   --bg: #e5ead4;
   --bg-olive: #c7d4a0;
@@ -16,7 +17,9 @@
   --accent: #ccb25a;
   --accent-bright: #f1da84;
   --accent-soft: rgba(204, 178, 90, 0.26);
-  /* Updated font families to match the Quarto source */
+  /* Use Montserrat for primary text and Playfair Display for
+     titles. These fonts evoke a refined, luxury feel similar
+     to high‑end jewellery brands. */
   --sans: "Montserrat", "Helvetica Neue", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   --serif: "Playfair Display", "Cormorant Garamond", "Georgia", serif;
   --radius-lg: 32px;
@@ -194,6 +197,18 @@ body::after {
   }
 }
 
+/* Subtle pulse for floating word pairs */
+@keyframes word-pulse {
+  0%, 100% {
+    transform: translate(-50%, -50%) scale(1);
+    text-shadow: 0 0 0 rgba(241, 218, 132, 0.0);
+  }
+  50% {
+    transform: translate(-50%, -50%) scale(1.06);
+    text-shadow: 0 0 14px rgba(241, 218, 132, 0.35);
+  }
+}
+
 a {
   color: inherit;
   text-decoration: none;
@@ -241,7 +256,9 @@ a:focus-visible::after {
   z-index: 5;
 }
 
-/* Persistent wordmark that appears next to the logo in the navigation */
+/* Brand text that appears persistently in the top left next to the logo.  Its
+   uppercase lettering and generous letter‑spacing give it the stature of
+   a luxury wordmark. */
 .nav-brand {
   display: flex;
   align-items: center;
@@ -254,6 +271,8 @@ a:focus-visible::after {
   white-space: nowrap;
 }
 
+/* When the viewport is small, ensure the brand does not crowd out the
+   navigation links by reducing its size slightly. */
 @media (max-width: 480px) {
   .nav-brand {
     font-size: 0.8rem;
@@ -350,13 +369,59 @@ main {
   animation: logo-pulse 5.2s ease-in-out infinite;
 }
 
-/* Enlarged logo variant used on the homepage hero */
+/* A special variant of the logo used on the home page when
+   displayed alone.  It scales larger to command attention at
+   the centre of the viewport. */
 .center-logo {
   width: clamp(200px, 30vw, 360px);
   height: clamp(200px, 30vw, 360px);
   object-fit: contain;
   filter: drop-shadow(0 12px 32px rgba(32, 35, 29, 0.16));
   animation: logo-pulse 6s ease-in-out infinite;
+}
+
+/* Raise the home hero a bit higher on the page */
+#home.hero.centered {
+  align-items: start;
+  padding-top: clamp(32px, 12vh, 160px);
+}
+
+/* Floating phrases scattered around the viewport on the home hero */
+.floating-phrases {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.phrase {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  font-family: var(--serif);
+  letter-spacing: 0.16em;
+  font-size: clamp(0.85rem, 1.4vw, 1.15rem);
+  color: var(--ink);
+  opacity: 0.82;
+  animation: word-pulse 6.8s ease-in-out infinite;
+  white-space: nowrap;
+}
+
+/* Individual positions for each phrase */
+.phrase-a { left: 16%; top: 22%; }
+.phrase-b { left: 84%; top: 26%; }
+.phrase-c { left: 14%; top: 68%; }
+.phrase-d { left: 78%; top: 76%; }
+
+@media (max-width: 900px) {
+  /* Keep logo reasonably high but center-aligned on smaller screens */
+  #home.hero.centered { align-items: center; padding-top: clamp(24px, 10vh, 120px); }
+}
+
+@media (max-width: 700px) {
+  /* Hide floating phrases on very small screens to avoid clutter */
+  .floating-phrases { display: none; }
 }
 
 .hero-kicker {
@@ -637,7 +702,13 @@ main {
   align-items: start;
 }
 
-/* Contact page styling.  See source styles.css for detailed comments. */
+/* -------------------------------------------------------------------
+   Contact page layout
+   The contact section uses a two‑column card that positions the
+   invitation and the practical details side by side on wide screens
+   and stacks them on narrow screens.  This layout evokes the feel of
+   a high‑end brochure while keeping information easy to digest.  */
+
 .contact-container {
   max-width: 920px;
   background: rgba(255, 255, 255, 0.25);

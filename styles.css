@@ -197,6 +197,18 @@ body::after {
   }
 }
 
+/* Subtle pulse for floating word pairs */
+@keyframes word-pulse {
+  0%, 100% {
+    transform: translate(-50%, -50%) scale(1);
+    text-shadow: 0 0 0 rgba(241, 218, 132, 0.0);
+  }
+  50% {
+    transform: translate(-50%, -50%) scale(1.06);
+    text-shadow: 0 0 14px rgba(241, 218, 132, 0.35);
+  }
+}
+
 a {
   color: inherit;
   text-decoration: none;
@@ -366,6 +378,50 @@ main {
   object-fit: contain;
   filter: drop-shadow(0 12px 32px rgba(32, 35, 29, 0.16));
   animation: logo-pulse 6s ease-in-out infinite;
+}
+
+/* Raise the home hero a bit higher on the page */
+#home.hero.centered {
+  align-items: start;
+  padding-top: clamp(32px, 12vh, 160px);
+}
+
+/* Floating phrases scattered around the viewport on the home hero */
+.floating-phrases {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.phrase {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  font-family: var(--serif);
+  letter-spacing: 0.16em;
+  font-size: clamp(0.85rem, 1.4vw, 1.15rem);
+  color: var(--ink);
+  opacity: 0.82;
+  animation: word-pulse 6.8s ease-in-out infinite;
+  white-space: nowrap;
+}
+
+/* Individual positions for each phrase */
+.phrase-a { left: 16%; top: 22%; }
+.phrase-b { left: 84%; top: 26%; }
+.phrase-c { left: 14%; top: 68%; }
+.phrase-d { left: 78%; top: 76%; }
+
+@media (max-width: 900px) {
+  /* Keep logo reasonably high but center-aligned on smaller screens */
+  #home.hero.centered { align-items: center; padding-top: clamp(24px, 10vh, 120px); }
+}
+
+@media (max-width: 700px) {
+  /* Hide floating phrases on very small screens to avoid clutter */
+  .floating-phrases { display: none; }
 }
 
 .hero-kicker {
