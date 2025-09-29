@@ -390,8 +390,8 @@ main {
    displayed alone.  It scales larger to command attention at
    the centre of the viewport. */
 .center-logo {
-  width: clamp(200px, 30vw, 360px);
-  height: clamp(200px, 30vw, 360px);
+  width: clamp(260px, 40vw, 520px);
+  height: clamp(260px, 40vw, 520px);
   object-fit: contain;
   filter: drop-shadow(0 12px 32px rgba(32, 35, 29, 0.16));
   animation: logo-pulse 6s ease-in-out infinite;
