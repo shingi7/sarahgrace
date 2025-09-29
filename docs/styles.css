@@ -47,6 +47,23 @@
   position: relative;
   text-align: center;
   margin-bottom: 0;
+  /* Fallback safe space so content doesn't sit under the fixed arrow */
+  padding-bottom: 120px;
+}
+
+/* Prefer targeted padding only when a scroll arrow exists */
+@supports selector(:has(*)) {
+  .full-section:has(.scroll-arrow) {
+    padding-bottom: clamp(110px, 14vh, 170px);
+  }
+  .section:has(.scroll-arrow) {
+    padding-bottom: clamp(110px, 14vh, 170px);
+  }
+}
+
+/* JS fallback for browsers without :has() */
+.section.has-scroll-arrow, .full-section.has-scroll-arrow {
+  padding-bottom: clamp(110px, 14vh, 170px);
 }
 
 /* Scroll arrow that guides users to the next page/section */
@@ -55,7 +72,7 @@
 .scroll-arrow {
   position: fixed;
   left: 50%;
-  bottom: 48px;
+  bottom: calc(24px + env(safe-area-inset-bottom));
   transform: translateX(-50%);
   width: 56px;
   height: 56px;
@@ -197,15 +214,15 @@ body::after {
   }
 }
 
-/* Subtle pulse for floating word pairs */
+/* Subtle pulse for floating word pairs below the logo */
 @keyframes word-pulse {
   0%, 100% {
-    transform: translate(-50%, -50%) scale(1);
+    transform: translateY(0) scale(1);
     text-shadow: 0 0 0 rgba(241, 218, 132, 0.0);
   }
   50% {
-    transform: translate(-50%, -50%) scale(1.06);
-    text-shadow: 0 0 14px rgba(241, 218, 132, 0.35);
+    transform: translateY(-6px) scale(1.06);
+    text-shadow: 0 0 14px rgba(241, 218, 132, 0.28);
   }
 }
 
@@ -386,42 +403,47 @@ main {
   padding-top: clamp(32px, 12vh, 160px);
 }
 
-/* Floating phrases scattered around the viewport on the home hero */
+/* Floating phrases row under the logo */
 .floating-phrases {
-  position: absolute;
-  inset: 0;
+  margin-top: clamp(12px, 2.2vh, 24px);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: clamp(8px, 2vw, 16px);
   pointer-events: none;
   z-index: 2;
 }
 
 .phrase {
-  position: absolute;
-  left: 50%;
-  top: 50%;
-  transform: translate(-50%, -50%);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.65);
+  border: 1px solid rgba(32, 35, 29, 0.14);
+  box-shadow: 0 8px 18px rgba(32, 35, 29, 0.06);
   font-family: var(--serif);
-  letter-spacing: 0.16em;
-  font-size: clamp(0.85rem, 1.4vw, 1.15rem);
+  text-transform: uppercase;
+  letter-spacing: 0.22em;
+  font-size: clamp(0.78rem, 1.1vw, 0.98rem);
   color: var(--ink);
-  opacity: 0.82;
-  animation: word-pulse 6.8s ease-in-out infinite;
+  opacity: 0.92;
   white-space: nowrap;
+  animation: word-pulse 6.8s ease-in-out infinite;
+  animation-delay: var(--delay, 0s);
 }
 
-/* Individual positions for each phrase */
-.phrase-a { left: 16%; top: 22%; }
-.phrase-b { left: 84%; top: 26%; }
-.phrase-c { left: 14%; top: 68%; }
-.phrase-d { left: 78%; top: 76%; }
+/* Gentle distinction across phrases via staggered delays and subtle tones */
+.phrase-a { --delay: 0s; }
+.phrase-b { --delay: 0.4s; background: rgba(232, 238, 214, 0.72); }
+.phrase-c { --delay: 0.8s; }
+.phrase-d { --delay: 1.2s; background: rgba(255, 255, 255, 0.58); }
 
 @media (max-width: 900px) {
-  /* Keep logo reasonably high but center-aligned on smaller screens */
+  /* Keep logo reasonably high but centered on smaller screens */
   #home.hero.centered { align-items: center; padding-top: clamp(24px, 10vh, 120px); }
-}
-
-@media (max-width: 700px) {
-  /* Hide floating phrases on very small screens to avoid clutter */
-  .floating-phrases { display: none; }
 }
 
 .hero-kicker {
@@ -1043,6 +1065,8 @@ footer {
   .hero.centered { gap: 22px; }
   .hero.centered .hero-title::after { bottom: -10px; }
 
+  .scroll-arrow { bottom: calc(18px + env(safe-area-inset-bottom)); }
+
   .hero-summary {
     order: -1;
   }
@@ -1079,4 +1103,6 @@ footer {
     flex-direction: row;
     align-items: center;
   }
+
+  .scroll-arrow { bottom: calc(14px + env(safe-area-inset-bottom)); }
 }

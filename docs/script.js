@@ -120,6 +120,12 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   });
 
+  // Ensure sections with a fixed scroll arrow leave safe space at bottom
+  document.querySelectorAll('.section .scroll-arrow').forEach(el => {
+    const section = el.closest('.section');
+    if (section) section.classList.add('has-scroll-arrow');
+  });
+
   // Contact form helper for Formspree (placeholder endpoint for now).
   const form = document.getElementById('contact-form');
   if (!form) {
