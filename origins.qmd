@@ -1,0 +1,76 @@
+---
+title: ""
+format: html
+---
+
+```{=html}
+<canvas id="sparkle-canvas" class="sparkle-canvas"></canvas>
+<nav class="top-nav">
+  <div class="nav-left" style="display: flex; align-items: center; gap: 14px;">
+    <div class="nav-logo-wrapper">
+      <img src="logo.png" alt="Sarah Grace Foundation emblem" class="nav-logo">
+    </div>
+    <div class="nav-brand">The Sarah Grace Foundation</div>
+  </div>
+  <div class="nav-right">
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="origins.html">Origins</a>
+      <a href="services.html">Programs</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </div>
+  
+</nav>
+
+<main>
+  <section id="origins" class="section visible">
+    <div class="story-frame">
+      <div>
+        <img src="logo.png" alt="Sarah Grace Foundation" class="hero-logo" />
+      </div>
+      <div class="section-heading">
+        <h2>The Origins of the Sarah Grace Foundation</h2>
+      </div>
+    </div>
+
+    <div class="content-card narrative-card" style="margin-top: 18px;">
+      <h3>A Story of Legacy, Loss, and Unyielding Love</h3>
+      <p>The Sarah Grace Foundation was born out of abundant love, courage, selflessness, and relentless service. It is not just an organization, it is a heartbeat — the continuation of a story marked with sacrifice and hope.</p>
+    </div>
+
+    <div class="content-card narrative-card" style="margin-top: 18px;">
+      <h3>A Legacy Etched in Loss and Service</h3>
+      <p>The story begins with my mother, <em>Sarah Grace</em>. <em>Sarah Grace</em> married young, as was common in her time, and unfortunately lost her parents not too long after. Without a strong family support structure to fall back on, she could have surrendered to grief, but instead chose to stand tall: determined, courageous, and unyielding.</p>
+      <p>Tragedy struck again when my father, Silvenous Sixpence, died, rendering her a widow with nine children. She never remarried, but proceeded to pour every ounce of herself into raising us and uplifting others around her. She transformed her pain and misfortune into purpose.</p>
+    </div>
+
+    <div class="content-card narrative-card" style="margin-top: 18px;">
+      <h3>A Life of Relentless Service</h3>
+      <p>A schoolteacher by profession, she became an educator on life itself. She taught underprivileged individuals to bake, sew, knit, and develop skills that could sustain them. Her days began at 3 a.m. with prayer, at 4 a.m. she would travel to the market to purchase produce for her vegetable stall. We, her children, worked shifts after school, learning not just business, but the face of dignity, discipline, and service.</p>
+      <p>It must be stressed that <em>Sarah Grace’s</em> greatest gift was her open heart. Our small home became a refuge for the hungry, the broken, and the displaced — often 25 to 30 people at a time, some relatives, most strangers. She fed them, housed them, prayed with them, taught them, and restored their dignity. She served tirelessly and quietly without seeking recognition. Her joy was seeing lives transformed. Her home was always open, her life always on call.</p>
+    </div>
+
+    <div class="content-card narrative-card" style="margin-top: 18px;">
+      <h3>A Call That Echoes</h3>
+      <p>Now, 33 years after her passing, her legacy still lives on. The very people she once fed are now grandparents. Unfortunately, many remain trapped in cycles of poverty, yet they still remember the hope she planted. When they see us, her children, their eyes fill with tears of joy, hope, and expectation. They look to us for the same light she once gave.</p>
+      <p>The Sarah Grace Foundation is our answer to that call. It is the continuation of her life’s work — not just to give handouts, but to give opportunity, to give life itself. As we are more concerned with aiding in the facilitation of a life worth living. A chance to learn. A chance to grow. A chance to rewrite their story. A chance to build a future filled with purpose and possibility.</p>
+    </div>
+
+    <div class="content-card narrative-card" style="margin-top: 18px;">
+      <h3>A Ripple Effect of Hope</h3>
+      <p>My mother, <em>Sarah Grace</em> executed her mission in silence. We write it now so her legacy will live on for generations to come. One person can spark a ripple that touches thousands. One home can become a wellspring of hope. One act of love can echo into eternity.</p>
+      <p>That was <em>Sarah Grace</em> — beautiful, bold, courageous. She lived. She loved. She conquered. She made a difference. She left not just a legacy, but a call to action.</p>
+      <p>This Foundation is the answer to that call.</p>
+    </div>
+
+    <a href="services.html" class="scroll-arrow" aria-label="Explore our programs">
+      <span class="arrow-down"></span>
+    </a>
+
+  </section>
+</main>
+
+<footer></footer>
+```

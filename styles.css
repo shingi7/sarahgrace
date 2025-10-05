@@ -397,10 +397,15 @@ main {
   animation: logo-pulse 6s ease-in-out infinite;
 }
 
-/* Raise the home hero a bit higher on the page */
+/* Position the Home hero higher in the viewport */
+#home.full-section {
+  justify-content: flex-start;
+  padding-top: clamp(4px, 3vh, 48px);
+}
+
 #home.hero.centered {
   align-items: start;
-  padding-top: clamp(32px, 12vh, 160px);
+  padding-top: clamp(2px, 3vh, 56px);
 }
 
 /* Floating phrases row under the logo */
@@ -442,8 +447,9 @@ main {
 .phrase-d { --delay: 1.2s; background: rgba(255, 255, 255, 0.58); }
 
 @media (max-width: 900px) {
-  /* Keep logo reasonably high but centered on smaller screens */
-  #home.hero.centered { align-items: center; padding-top: clamp(24px, 10vh, 120px); }
+  /* Keep logo high on smaller screens as well */
+  #home.full-section { padding-top: clamp(2px, 3vh, 36px); }
+  #home.hero.centered { align-items: center; padding-top: clamp(2px, 3vh, 44px); }
 }
 
 .hero-kicker {

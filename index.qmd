@@ -17,6 +17,7 @@ format: html
     <div class="nav-links">
       <a href="index.html">Home</a>
       <a href="about.html">About</a>
+      <a href="origins.html">Origins</a>
       <a href="services.html">Programs</a>
       <a href="contact.html">Contact</a>
     </div>
