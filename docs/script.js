@@ -35,7 +35,11 @@ document.addEventListener('DOMContentLoaded', () => {
 
       flakes.length = 0;
       const area = width * height;
-      const desired = Math.min(220, Math.round(area / 8500));
+      const isHome = !!document.getElementById('home');
+      // Fewer sparkles on inner pages to improve load/perf
+      const desired = isHome
+        ? Math.min(200, Math.round(area / 8500))
+        : Math.min(120, Math.round(area / 14000));
       for (let i = 0; i < desired; i += 1) {
         flakes.push(createFlake());
       }
