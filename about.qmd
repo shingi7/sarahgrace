@@ -7,9 +7,6 @@ format: html
 <canvas id="sparkle-canvas" class="sparkle-canvas"></canvas>
 <nav class="top-nav">
   <div class="nav-left" style="display: flex; align-items: center; gap: 14px;">
-    <div class="nav-logo-wrapper">
-      <img src="logo.png" alt="Sarah Grace Foundation emblem" class="nav-logo">
-    </div>
     <div class="nav-brand">The Sarah Grace Foundation</div>
   </div>
   <div class="nav-right">
@@ -30,7 +27,7 @@ format: html
     to the Programs & Pillars page.
   -->
   <section id="about" class="section visible">
-    
+
     <!-- Vision & Mission -->
     <div class="section-heading">
       <h2>Vision and Mission</h2>
@@ -39,88 +36,29 @@ format: html
     <div class="foundation-grid">
       <div class="foundation-card">
         <h3>Our Vision</h3>
-        <p>To empower &amp; enable by raising <strong>bold, purpose‑driven individuals</strong> who walk confidently in their true identity, unlock their potential, and become <strong>changemakers</strong> in their communities and beyond for a ripple effect — pass it forward.</p>
+        <p>To raise bold, purpose-driven individuals—especially from under-resourced and marginalized communities—by giving them the tools, platforms, and support to unlock their potential and become catalysts of change in their families, communities, and the world.</p>
+        <p>We envision a world where young people from all backgrounds have the chance to write their own stories, break cycles of poverty, and walk confidently in their purpose.</p>
       </div>
       <div class="foundation-card">
         <h3>Our Mission</h3>
-        <p>To help underprivileged individuals rise with <strong>boldness, freedom, and purpose</strong> — creation is waiting, <strong>and we are raising</strong>.</p>
-        <p>We are committed to <strong>holistic empowerment — mind, body, and spirit</strong> through mentorship, education, social and athletic skills development.</p>
-        <p>We aim to create spaces where youth are empowered, voices are heard, talents are honed, and dreams are born.</p>
+        <p>We are committed to holistic empowerment—reaching the mind, body, and spirit of every youth we serve.</p>
+        <p>Through mentorship, education, life-skills training, and community development, we provide the scaffolding needed for them to:</p>
+        <p>- Recover their identity</p>
+        <p>- Develop resilient character</p>
+        <p>- Acquire practical, employable skills through education, sports, etc.</p>
+        <p>- Step into purpose</p>
+        <p>- Ignite others in return</p>
+        <p>We believe that every life we empower becomes a spark that lights another—and so we are building not just better futures, but generational ripples of transformation.</p>
       </div>
     </div>
 
-    <!-- Why We Exist -->
-    <div class="content-card narrative-card">
-      <h3>Why We Exist</h3>
-      <p><strong>To rewrite that story and change the statistics.</strong></p>
-      <p>Sarah Grace was born because of the <strong>loud cries around us</strong> and a hunger to <strong>create space and give an opportunity to the overlooked and the poor to thrive</strong>.</p>
-      <p><em>In Zimbabwe and beyond, a generation is silently crying out — for direction, purpose, and hope. Amid poverty, trauma, political, economic and social pressure, and hopelessness, many underprivileged youths have fallen into moral decadence, resulting in despair, addiction, stagnation, engaging in many forms of immorality — even leading to premature death.</em></p>
-    </div>
-
-    <!-- Our Objective -->
-    <div class="content-card">
-      <h3>Our Objective</h3>
-      <ul class="gold-list">
-        <li>Not just to respond to need — but to <strong>awaken identity, dignity, and purpose</strong>.</li>
-        <li>Not just to launch a program — but to <strong>ignite movements of meaning and fire</strong>.</li>
-      </ul>
-    </div>
-
-    <!-- Belief and mode of work -->
-    <div class="foundation-grid">
-      <div class="foundation-card">
-        <h3>What We Believe</h3>
-        <p>At Sarah Grace Foundation we believe in creating a <strong>ripple effect of hope</strong> through multiple powerful pathways.</p>
-      </div>
-      <div class="foundation-card">
-        <h3>How We Work</h3>
-        <p>Our mission is to uplift and empower young people from disadvantaged backgrounds, helping them to overcome obstacles, build self‑esteem, and achieve their dreams through mentorship, education, sports development and community support.</p>
-      </div>
-    </div>
-
-    <!-- Organisation overview -->
-    <div class="content-card narrative-card">
-      <p>Sarah Grace Foundation is a nonprofit organization based in Zimbabwe, with its head office in Harare. It is dedicated to empowering and mentoring young people from underprivileged backgrounds. Our mission is to provide these youths with the survival tools, resources, and support they need to realize their full potential and overcome the challenges they face. We believe that every life deserves a chance to live to its full potential with pride, regardless of circumstance.</p>
-    </div>
-
-    <!-- Core pillars -->
-    <div class="content-card narrative-card">
-      <h3>Core Pillars</h3>
-      <ul class="gold-list">
-        <li>
-          <strong>Identity &amp; Inner Healing</strong><br>
-          We help youth rediscover who they are, heal from what they’ve been through, and boldly declare: <em>"I am a person of worth."</em>
-        </li>
-        <li>
-          <strong>Education Access &amp; Opportunity</strong><br>
-          We remove financial barriers by paying school fees and providing essentials for academic success.
-        </li>
-        <li>
-          <strong>Vocational &amp; Entrepreneurial Training</strong><br>
-          From tailoring and welding to digital literacy and acting — we equip youth with marketable skills to thrive.
-        </li>
-        <li>
-          <strong>Mentorship &amp; Emotional Support</strong><br>
-          Structured mentorship builds <strong>confidence, character, and community</strong>.
-        </li>
-        <li>
-          <strong>Sports &amp; Recreation</strong><br>
-          Soccer, frisbee, rugby, track &amp; field — these structured programs <strong>keep youth off the streets</strong>, help discover talent, and teach discipline.
-        </li>
-        <li>
-          <strong>Community Rebuilding</strong><br>
-          We renovate abandoned buildings into <strong>safe, vibrant hubs</strong> for gathering, learning, and launching purpose. <em>#Bloom where you are planted.</em>
-        </li>
-      </ul>
-    </div>
-
-    <!-- Our Core Pillars (detailed) -->
+    <!-- Our Core Pillars -->
     <div class="content-card narrative-card">
       <h3>Our Core Pillars</h3>
       <ol>
         <li>
           <strong>Identity &amp; Inner Healing</strong>
-          <p>We help youth discover who they are, heal from what they have been through, and learn to boldly declare: <em>"I am a person of worth."</em></p>
+          <p>We help youth discover who they are, heal from past traumas, and learn to boldly declare: <em>"I am a person of worth."</em></p>
         </li>
         <li>
           <strong>Education Access &amp; Opportunity</strong>
