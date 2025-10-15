@@ -6,7 +6,7 @@ format: html
 ```{=html}
 <canvas id="sparkle-canvas" class="sparkle-canvas"></canvas>
 <nav class="top-nav">
-  <div class="nav-left" style="display: flex; align-items: center; gap: 14px;">
+  <div class="nav-left">
     <div class="nav-brand">The Sarah Grace Foundation</div>
   </div>
   <div class="nav-right">
@@ -31,6 +31,8 @@ format: html
     </div>
 
     <div class="content-card narrative-card">
+      <p><strong>Venue:</strong> Bulawayo, Zimbabwe</p>
+      <p><strong>Date:</strong> 13 December 2025</p>
       <p><strong>Target Group:</strong> 100–200 school‑aged children (primary &amp; secondary)</p>
     </div>
 
@@ -62,12 +64,6 @@ format: html
         <li>To give practical school tools that empower them to begin 2026 with readiness and motivation</li>
       </ul>
     </div>
-
-    <div class="content-card narrative-card">
-      <h3>Why Ultimate Frisbee?</h3>
-      <p>Although ultimate frisbee is still a relatively new sport in Zimbabwe, we chose it because it is uniquely effective at bringing people together. Built on the Spirit of the Game, ultimate frisbee encourages respect, sportsmanship and peaceful resolution of disputes; all within a welcoming environment regardless of race, age, gender or socio‑economic background. It is truly a sport for everyone. It is also cost effective, easy to learn, and most importantly, it is loads of fun.</p>
-    </div>
-  </section>
 
     <a href="contact.html" class="scroll-arrow" aria-label="Get in touch">
       <span class="arrow-down"></span>

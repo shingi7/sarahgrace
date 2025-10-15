@@ -110,6 +110,12 @@
   backdrop-filter: blur(10px);
   box-shadow: var(--shadow-light);
   color: var(--ink);
+  text-align: center;
+  margin: 0 auto;
+}
+
+.content-card + .content-card {
+  margin-top: 18px;
 }
 
 /* Refine typography for headings and remove decorative lines */
@@ -151,6 +157,7 @@ body {
   position: relative;
   overflow-x: hidden;
   scroll-behavior: smooth;
+  text-align: center;
 }
 
 body::before,
@@ -266,16 +273,26 @@ a:focus-visible::after {
   margin: 0 auto;
   padding: 42px 28px 18px;
   display: flex;
-  justify-content: space-between;
+  justify-content: center;
   align-items: center;
   gap: 24px;
+  flex-wrap: wrap;
   position: relative;
   z-index: 5;
+  text-align: center;
 }
 
 /* Brand text that appears persistently in the top left next to the logo.  Its
    uppercase lettering and generous letter‑spacing give it the stature of
    a luxury wordmark. */
+.nav-left,
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  justify-content: center;
+}
+
 .nav-brand {
   display: flex;
   align-items: center;
@@ -306,8 +323,6 @@ a:focus-visible::after {
 }
 
 .nav-right {
-  display: flex;
-  align-items: center;
   gap: 28px;
 }
 
@@ -317,6 +332,8 @@ a:focus-visible::after {
   font-size: 0.95rem;
   text-transform: uppercase;
   letter-spacing: 0.18em;
+  justify-content: center;
+  flex-wrap: wrap;
 }
 
 .nav-links a {
@@ -342,6 +359,10 @@ a:focus-visible::after {
 
 main {
   padding: 0 28px 120px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
 }
 
 .section {
@@ -350,6 +371,7 @@ main {
   opacity: 0;
   transform: translateY(32px);
   transition: opacity 0.6s ease, transform 0.6s ease;
+  text-align: center;
 }
 
 .section.visible {
@@ -564,12 +586,15 @@ main {
   flex-direction: column;
   gap: 16px;
   color: var(--ink-soft);
+  align-items: center;
 }
 
 .highlight-list li {
   display: flex;
-  align-items: flex-start;
+  align-items: center;
   gap: 12px;
+  text-align: center;
+  justify-content: center;
 }
 
 .highlight-list li::before {
@@ -581,7 +606,8 @@ main {
 
 .section-heading {
   max-width: 700px;
-  margin-bottom: 46px;
+  margin: 0 auto 46px;
+  text-align: center;
 }
 
 .section-heading .kicker {
@@ -592,6 +618,7 @@ main {
   margin-bottom: 16px;
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 10px;
   background: rgba(255, 255, 255, 0.7);
   border: 1px solid rgba(32, 35, 29, 0.14);
@@ -611,13 +638,14 @@ main {
 .section-heading h2::after {
   content: "";
   position: absolute;
-  left: 0;
+  left: 50%;
   bottom: -10px;
   width: 90px;
   height: 6px;
   border-radius: 4px;
   background: linear-gradient(90deg, var(--accent), rgba(204,178,90,0));
   opacity: 0.55;
+  transform: translateX(-50%);
 }
 
 .section-heading p {
@@ -638,6 +666,7 @@ main {
   box-shadow: var(--shadow-light);
   backdrop-filter: blur(10px);
   transition: transform var(--transition), box-shadow var(--transition);
+  text-align: center;
 }
 
 .foundation-card h3 {
@@ -650,13 +679,14 @@ main {
 .foundation-card h3::after {
   content: "";
   position: absolute;
-  left: 0;
+  left: 50%;
   bottom: -8px;
   width: 60px;
   height: 4px;
   border-radius: 3px;
   background: linear-gradient(90deg, var(--accent), rgba(204,178,90,0));
   opacity: 0.5;
+  transform: translateX(-50%);
 }
 
 .foundation-card:hover {
@@ -679,6 +709,21 @@ main {
   color: var(--ink-soft);
 }
 
+.narrative-card ol {
+  list-style-position: inside;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  align-items: center;
+}
+
+.narrative-card ol li {
+  max-width: 720px;
+  text-align: center;
+}
+
 .card-kicker {
   text-transform: uppercase;
   letter-spacing: 0.28em;
@@ -695,21 +740,22 @@ main {
   flex-direction: column;
   gap: 12px;
   color: var(--ink-soft);
+  align-items: center;
 }
 
 .gold-list li {
-  position: relative;
-  padding-left: 22px;
+  padding-left: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
 }
 
 .gold-list li::before {
   content: "✺";
-  position: absolute;
-  left: 0;
-  top: 0;
+  position: static;
   color: var(--accent-bright);
   font-size: 0.75rem;
-  transform: translateY(4px);
 }
 
 .foundation-card h3 {
@@ -727,7 +773,9 @@ main {
   display: grid;
   gap: 42px;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  align-items: start;
+  align-items: center;
+  justify-items: center;
+  text-align: center;
 }
 
 /* -------------------------------------------------------------------
@@ -801,12 +849,7 @@ main {
 @media (min-width: 768px) {
   .contact-container {
     flex-direction: row;
-    align-items: flex-start;
-    text-align: left;
-  }
-  .contact-message,
-  .contact-info {
-    text-align: left;
+    align-items: center;
   }
 }
 
@@ -965,6 +1008,9 @@ main {
   border: 1px solid rgba(32, 35, 29, 0.12);
   box-shadow: var(--shadow-soft);
   backdrop-filter: blur(14px);
+  max-width: 920px;
+  margin: 24px auto 0;
+  text-align: center;
 }
 
 /* Quick contact info card */
@@ -1038,13 +1084,13 @@ footer {
 @media (max-width: 900px) {
   .top-nav {
     flex-direction: column;
-    align-items: flex-start;
+    align-items: center;
     gap: 12px;
   }
 
   .nav-right {
     width: 100%;
-    justify-content: space-between;
+    justify-content: center;
   }
 
   .nav-links {
