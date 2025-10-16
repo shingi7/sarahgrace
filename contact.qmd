@@ -52,11 +52,11 @@ format: html
       <h3>Contact Details</h3>
       <div class="quick-contact">
         <div class="label">Email</div>
-        <div class="value"><a href="mailto:fungie@sarahgracefoundation.org">fungie@sarahgracefoundation.org</a></div>
+        <div class="value"><a href="mailto:info@sarahgracefoundation.org">info@sarahgracefoundation.org</a></div>
         <div class="label">WhatsApp</div>
-        <div class="value"><a href="tel:+263772915252">+263&nbsp;772&nbsp;91&nbsp;5252</a></div>
+        <div class="value"><a href="tel:+263773120310">+263&nbsp;773&nbsp;120&nbsp;310</a></div>
         <div class="label">Headquarters</div>
-        <div class="value">7 Sherborn Ct, Medford, MA, 02155, USA</div>
+        <div class="value">P.O. Box BW 1783, Harare, Zimbabwe</div>
         <div class="label">Website</div>
         <div class="value"><a href="index.html">Click here</a></div>
       </div>
