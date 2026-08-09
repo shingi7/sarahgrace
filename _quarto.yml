@@ -1,20 +1,42 @@
 project:
   type: website
   output-dir: docs
+  render:
+    - index.qmd
+    - about.qmd
+    - origins.qmd
+    - services.qmd
+    - contact.qmd
   resources:
+    - CNAME
+    - robots.txt
     - styles.css
     - script.js
-    - assets/after.html
-    - logo.png
-    - assets/vine-pattern.png
+    - assets/header.html
+    - assets/footer.html
+    - assets/head.html
+    - assets/golden-thread.svg
+    - assets/logo-hero.png
+    - assets/favicon.png
 
 website:
   title: "Sarah Grace Foundation"
+  site-url: https://sarahgracefoundation.org
+  description: "The Sarah Grace Foundation carries a legacy of service forward through opportunity, dignity, and belonging for young people in Zimbabwe."
+  image: assets/logo-hero.png
+  favicon: assets/favicon.png
+  open-graph: true
+  twitter-card: true
+  search: false
   navbar: false
 
 format:
   html:
+    theme: none
     css: styles.css
     toc: false
-    include-after-body: assets/after.html
     page-layout: custom
+    include-in-header: assets/head.html
+    include-before-body: assets/header.html
+    include-after-body: assets/footer.html
+    lang: en

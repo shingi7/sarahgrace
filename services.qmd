@@ -1,76 +1,25 @@
 ---
 title: ""
-format: html
+pagetitle: "Programs | Sarah Grace Foundation"
+description: "Explore six program focus areas and the transparent archive of the Sarah Grace Foundation’s published Year-End Love Drive 2025 plan."
+canonical-url: https://sarahgracefoundation.org/services.html
 ---
 
 ```{=html}
-<canvas id="sparkle-canvas" class="sparkle-canvas"></canvas>
-<nav class="top-nav">
-  <div class="nav-left">
-    <div class="nav-brand">The Sarah Grace Foundation</div>
-  </div>
-  <div class="nav-right">
-    <div class="nav-links">
-      <a href="index.html">Home</a>
-      <a href="about.html">About</a>
-      <a href="origins.html">Origins</a>
-      <a href="services.html">Programs</a>
-      <a href="contact.html">Contact</a>
-    </div>
-  </div>
-</nav>
+<main id="main-content" class="page-main inner-page programs-page">
+  <section class="page-hero" aria-labelledby="programs-title"><div class="container page-hero-grid"><div><p class="eyebrow">Programs</p><h1 id="programs-title">Six pathways to possibility.</h1><p class="hero-lead">The foundation’s program vision reaches the whole person—identity, education, skills, mentorship, movement, and community.</p></div><div class="page-hero-aside"><span class="chapter-mark">03 / 04</span><p>Focus areas, held together by a single thread: the chance to become.</p><img src="assets/golden-thread.svg" alt="" width="800" height="360" aria-hidden="true"></div></div></section>
 
-<main>
-  <!-- Intro hero -->
+  <section class="content-section" aria-labelledby="focus-title"><div class="container"><div class="section-intro section-intro--split"><div><p class="eyebrow">Program focus areas</p><h2 id="focus-title">Support for the whole person.</h2></div><p>These are areas of focus and intent, not claims that every program is currently operating at scale.</p></div><ol class="program-list">
+    <li class="program-item"><span class="program-index">01</span><div><h3>Identity &amp; Inner Healing</h3><p><strong>The barrier:</strong> experiences that can erode worth, confidence, and a sense of self.</p><p><strong>The support:</strong> space to recover identity, build confidence, and recognize personal worth.</p><p><strong>The hope:</strong> young people able to move forward with agency and a stronger sense of self.</p></div></li>
+    <li class="program-item"><span class="program-index">02</span><div><h3>Education Access &amp; Opportunity</h3><p><strong>The barrier:</strong> limited access to learning and essential academic support.</p><p><strong>The support:</strong> an open door to education and the tools needed to take part.</p><p><strong>The hope:</strong> a young person with more room to learn, choose, and shape a future.</p></div></li>
+    <li class="program-item"><span class="program-index">03</span><div><h3>Vocational &amp; Entrepreneurial Training</h3><p><strong>The barrier:</strong> a lack of practical and employable skills.</p><p><strong>The support:</strong> relevant tools and life skills that can support sustainable futures.</p><p><strong>The hope:</strong> practical capability that can open pathways to work and enterprise.</p></div></li>
+    <li class="program-item"><span class="program-index">04</span><div><h3>Mentorship &amp; Emotional Support</h3><p><strong>The barrier:</strong> navigating growth without trusted guidance or emotional support.</p><p><strong>The support:</strong> mentorship that develops resilience, character, emotional intelligence, and guidance.</p><p><strong>The hope:</strong> young people with support to make choices, grow, and lead with integrity.</p></div></li>
+    <li class="program-item"><span class="program-index">05</span><div><h3>Sports &amp; Recreation</h3><p><strong>The barrier:</strong> too few structured opportunities for movement, teamwork, and joy.</p><p><strong>The support:</strong> recreation that builds discipline, teamwork, and space for talent.</p><p><strong>The hope:</strong> confidence, connection, and the joy of taking part.</p></div></li>
+    <li class="program-item"><span class="program-index">06</span><div><h3>Community Rebuilding</h3><p><strong>The barrier:</strong> neglected spaces that do not yet support learning or belonging.</p><p><strong>The support:</strong> the possibility of safe hubs for learning, restoration, and innovation.</p><p><strong>The hope:</strong> shared places where a community can imagine and build what comes next.</p></div></li>
+  </ol></div></section>
 
-  <!-- Year-End Love Drive 2025 -->
-  <section class="section visible">
-    <div class="section-heading">
-      <h2>Year‑End Love Drive 2025</h2>
-      <div class="kicker">You Are Seen. You Are Loved. Your Future is Bright.</div>
-    </div>
+  <section class="archive-section" aria-labelledby="archive-title"><div class="container archive-layout"><div class="archive-heading"><p class="eyebrow">2025 initiative archive</p><h2 id="archive-title">Year-End Love Drive</h2><p class="archive-theme">“You Are Seen. You Are Loved. Your Future is Bright.”</p><dl class="archive-facts"><div><dt>Venue</dt><dd>Bulawayo, Zimbabwe</dd></div><div><dt>Date in the published plan</dt><dd>13 December 2025</dd></div><div><dt>Published target group</dt><dd>100–200 primary- and secondary-school-aged children</dd></div></dl></div><div class="archive-body"><div class="transparency-note"><strong>Transparency note</strong><p>This section preserves the foundation’s published 2025 program plan. Verified outcomes, partner acknowledgements, and photographs are not yet included in the source material.</p></div><h3>Objectives in the published plan</h3><ul class="clean-list"><li>Celebrate and uplift children with joy, gifts, and food.</li><li>Remind them they are not forgotten—they are loved, seen, and valued.</li><li>Introduce healthy recreation through ultimate frisbee and plant seeds of hope and confidence for the new year.</li><li>Provide practical school tools to begin 2026 with readiness and motivation.</li></ul><details class="schedule-details"><summary>View the published full-day schedule</summary><div class="schedule"><p class="schedule-note">9:00 AM–4:30 PM · schedule as published in the plan</p><ol class="schedule-list"><li><time>9:00–9:30 AM</time><span><strong>Arrival &amp; Registration</strong> — Welcome table, name tags, Sarah Grace golf t-shirt distribution, and music.</span></li><li><time>9:30–9:45 AM</time><span><strong>Opening Prayer &amp; Welcome Remarks</strong> — Brief devotion and purpose of the event by a foundation representative.</span></li><li><time>9:45–10:15 AM</time><span><strong>Icebreakers &amp; Name Games</strong> — Activities to help children connect with one another.</span></li><li><time>10:15–10:45 AM</time><span><strong>Motivational Talk</strong> — A young achiever or local role model shares a message of hope and resilience.</span></li><li><time>10:45–11:15 AM</time><span><strong>Frisbee Fun Time — Session 1</strong> — Simple frisbee drills and a basic game introduction.</span></li><li><time>11:15 AM–12:00 PM</time><span><strong>Group Activities &amp; Creative Expression</strong> — Art, music, and a dance circle.</span></li><li><time>12:00–1:00 PM</time><span><strong>Lunch</strong> — A nutritious meal served to all guests, with a serving station for younger children.</span></li><li><time>1:00–1:45 PM</time><span><strong>Frisbee Tournament — Session 2</strong> — Small-sided matches, teamwork, and a rotational format.</span></li><li><time>1:45–2:30 PM</time><span><strong>Storytelling Circle / Spoken Word</strong> — Uplifting stories, poems, or songs from children or guests.</span></li><li><time>2:30–3:00 PM</time><span><strong>Gift Distribution Ceremony</strong> — School packages and personal message cards.</span></li><li><time>3:00–3:45 PM</time><span><strong>Dance, Singing &amp; Celebration Time</strong> — Music, games, face painting, and singing.</span></li><li><time>3:45–4:15 PM</time><span><strong>Closing Words &amp; Blessing</strong> — Encouragement, thanks to volunteers and partners, and prayer for 2026.</span></li><li><time>4:15–4:30 PM</time><span><strong>Group Photos &amp; Departure</strong> — Group photos in t-shirts, farewells, and goodie bags.</span></li></ol></div></details></div></div></section>
 
-    <div class="content-card narrative-card">
-      <p><strong>Venue:</strong> Bulawayo, Zimbabwe</p>
-      <p><strong>Date:</strong> 13 December 2025</p>
-      <p><strong>Target Group:</strong> 100–200 school‑aged children (primary &amp; secondary)</p>
-    </div>
-
-    <div class="content-card narrative-card">
-      <h3>Full‑Day Programme Schedule (9:00 AM – 4:30 PM)</h3>
-      <ul class="gold-list">
-        <li><strong>9:00 – 9:30 AM</strong> — Arrival &amp; Registration: Welcome table, name tags, Sarah Grace golf t‑shirt distribution, music playing</li>
-        <li><strong>9:30 – 9:45 AM</strong> — Opening Prayer &amp; Welcome Remarks: Brief devotion and purpose of the event by foundation representative</li>
-        <li><strong>9:45 – 10:15 AM</strong> — Icebreakers &amp; Name Games: Fun activities to warm up and help kids connect with one another</li>
-        <li><strong>10:15 – 10:45 AM</strong> — Motivational Talk: A young achiever or local role model shares a short inspirational message of hope and resilience</li>
-        <li><strong>10:45 – 11:15 AM</strong> — Frisbee Fun Time — Session 1: Simple frisbee drills and basic game intro (groups of 20–30 children)</li>
-        <li><strong>11:15 AM – 12:00 PM</strong> — Group Activities &amp; Creative Expression: Art corner (coloring, drawing what you want to be), music &amp; dance circle</li>
-        <li><strong>12:00 – 1:00 PM</strong> — Lunch: Nutritious meal served to all guests. Special serving station for younger children</li>
-        <li><strong>1:00 – 1:45 PM</strong> — Frisbee Tournament — Session 2: Small‑sided matches, teamwork and laughter (rotational format)</li>
-        <li><strong>1:45 – 2:30 PM</strong> — Storytelling Circle / Spoken Word: Sharing uplifting stories, poems or songs from the kids or guests</li>
-        <li><strong>2:30 – 3:00 PM</strong> — Gift Distribution Ceremony: Each child receives a school package (books, pens, shoes, small gifts, etc.) and a personal message card</li>
-        <li><strong>3:00 – 3:45 PM</strong> — Dance, Singing &amp; Celebration Time: Christmas music, games, face painting, and joyful singing</li>
-        <li><strong>3:45 – 4:15 PM</strong> — Closing Words &amp; Blessing: Words of encouragement, thanks to volunteers &amp; partners, prayer for 2026</li>
-        <li><strong>4:15 – 4:30 PM</strong> — Group Photos &amp; Departure: Capture the joy, group photos in t‑shirts, farewell hugs and goodie bags handed out</li>
-      </ul>
-    </div>
-
-    <div class="content-card narrative-card">
-      <h3>Key Objectives</h3>
-      <ul class="gold-list">
-        <li>To celebrate and uplift children with joy, gifts, and food</li>
-        <li>To remind them they are not forgotten — they are loved, seen, and valued</li>
-        <li>To introduce healthy recreation (ultimate frisbee) and plant seeds of hope and confidence for the new year</li>
-        <li>To give practical school tools that empower them to begin 2026 with readiness and motivation</li>
-      </ul>
-    </div>
-
-    <a href="contact.html" class="scroll-arrow" aria-label="Get in touch">
-      <span class="arrow-down"></span>
-    </a>
-  </section>
-  
+  <section class="forest-cta" aria-labelledby="program-cta-title"><div class="container cta-inner"><p class="eyebrow eyebrow--gold">Keep the conversation current</p><h2 id="program-cta-title">Ask about current priorities.</h2><a class="button button--cream" href="contact.html">Get in touch <span aria-hidden="true">→</span></a></div></section>
 </main>
-
-<footer></footer>
 ```

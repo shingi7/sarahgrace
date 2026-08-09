@@ -1,71 +1,18 @@
 ---
 title: ""
-format: html
+pagetitle: "Get Involved | Sarah Grace Foundation"
+description: "Bring resources, partnership, time, or practical knowledge to a direct conversation with the Sarah Grace Foundation."
+canonical-url: https://sarahgracefoundation.org/contact.html
 ---
 
 ```{=html}
-<canvas id="sparkle-canvas" class="sparkle-canvas"></canvas>
-<nav class="top-nav">
-  <div class="nav-left">
-    <div class="nav-brand">The Sarah Grace Foundation</div>
-  </div>
-  <div class="nav-right">
-    <div class="nav-links">
-      <a href="index.html">Home</a>
-      <a href="about.html">About</a>
-      <a href="origins.html">Origins</a>
-      <a href="services.html">Programs</a>
-      <a href="contact.html">Contact</a>
-    </div>
-  </div>
-</nav>
+<main id="main-content" class="page-main inner-page contact-page">
+  <section class="page-hero" aria-labelledby="contact-title"><div class="container page-hero-grid"><div><p class="eyebrow">Get Involved</p><h1 id="contact-title">Bring what you have. Help someone become.</h1><p class="hero-lead">Support can take many forms—resources, partnership, time, practical knowledge, or a conversation that opens a door.</p></div><div class="page-hero-aside"><span class="chapter-mark">04 / 04</span><p>Start with a human conversation.</p><img src="assets/golden-thread.svg" alt="" width="800" height="360" aria-hidden="true"></div></div></section>
 
-<main>
-  <!--
-    Contact section merges the invitation and contact details into a
-    single centred card. The scroll arrow loops back to the home page.
-  -->
-  <section id="contact" class="section full-section">
-    <!-- Two‑column contact layout: Invitation (left) and Partner message (right) -->
-    <div class="contact-container">
-      <div class="contact-message">
-        <h3>Your Invitation — Be a Sponsor, Partner, or Supporter</h3>
-        <p>You don’t need to be from Zimbabwe to change a life in Zimbabwe.</p>
-        <p>You don’t need to speak the language to <strong>speak into someone’s destiny</strong>.</p>
-        <p>What you need is belief:</p>
-        <ul class="gold-list">
-          <li>That every life matters.</li>
-          <li>That your contribution—whether time, wisdom, or money—can transform generations.</li>
-          <li>That your legacy is not in what you gather—but in what you ignite. So come along with us and make a difference.</li>
-        </ul>
-      </div>
-      <div class="contact-message">
-        <h2 class="hero-title">Partner With Us</h2>
-        <p>We’re <strong>not building a brand</strong>—we are answering a summons.</p>
-        <p>And it echoes yours: <em>“Every life deserves a chance to be seen, to be heard, and to become.”</em></p>
-        <p><strong>1&nbsp;Corinthians&nbsp;3:9 – Founders</strong></p>
-      </div>
-    </div>
+  <section class="content-section" aria-labelledby="invitation-title"><div class="container"><div class="section-intro section-intro--split"><div><p class="eyebrow">An open invitation</p><h2 id="invitation-title">There is more than one way to stand with the work.</h2></div><p>Every life matters. Support can help carry a legacy forward—but the right next step begins by listening to current needs.</p></div><div class="invitation-grid invitation-grid--contact"><article class="invitation"><span class="invitation-index">A</span><h3>Sponsor or support</h3><p>Contact the foundation for current needs and responsible ways to contribute.</p><a class="text-link" href="mailto:info@sarahgracefoundation.org">Email the foundation <span aria-hidden="true">↗</span></a></article><article class="invitation"><span class="invitation-index">B</span><h3>Partner</h3><p>Begin a conversation about organizational or community collaboration.</p><a class="text-link" href="contact.html#contact-details">Start the conversation <span aria-hidden="true">↗</span></a></article><article class="invitation"><span class="invitation-index">C</span><h3>Volunteer or share expertise</h3><p>Offer mentorship, training, program support, or professional skills.</p><a class="text-link" href="https://wa.me/263773120310">Message on WhatsApp <span aria-hidden="true">↗</span></a></article></div></div></section>
 
-    <!-- Contact details as a clean card -->
-    <div class="contact-card">
-      <h3>Contact Details</h3>
-      <div class="quick-contact">
-        <div class="label">Email</div>
-        <div class="value"><a href="mailto:info@sarahgracefoundation.org">info@sarahgracefoundation.org</a></div>
-        <div class="label">WhatsApp</div>
-        <div class="value"><a href="tel:+263773120310">+263&nbsp;773&nbsp;120&nbsp;310</a></div>
-        <div class="label">Headquarters</div>
-        <div class="value">P.O. Box BW 1783, Harare, Zimbabwe</div>
-        <div class="label">Website</div>
-        <div class="value"><a href="index.html">Click here</a></div>
-      </div>
-    </div>
-    <a href="index.html" class="scroll-arrow" aria-label="Return to home">
-      <span class="arrow-down"></span>
-    </a>
-  </section>
+  <section id="contact-details" class="contact-details-section paper-deep" aria-labelledby="details-title"><div class="container contact-details-grid"><div><p class="eyebrow">Contact details</p><h2 id="details-title">Let’s find the useful next step.</h2><p>Reach the foundation directly using the details below. There is no form or payment system on this site.</p></div><div class="contact-list"><div><dt>Email</dt><dd><a href="mailto:info@sarahgracefoundation.org">info@sarahgracefoundation.org</a></dd></div><div><dt>WhatsApp</dt><dd><a class="contact-action" href="https://wa.me/263773120310">+263 773 120 310 <span aria-hidden="true">↗</span></a></dd></div><div><dt>Headquarters</dt><dd><address>P.O. Box BW 1783<br>Harare, Zimbabwe</address></dd></div><div><dt>Website</dt><dd><a href="https://sarahgracefoundation.org">sarahgracefoundation.org</a></dd></div></div></div></section>
+
+  <section class="forest-cta" aria-labelledby="contact-cta-title"><div class="container cta-inner"><p class="eyebrow eyebrow--gold">A legacy is measured by what we ignite</p><h2 id="contact-cta-title">Start where you are.</h2><div class="action-row"><a class="button button--cream" href="mailto:info@sarahgracefoundation.org">Email the foundation <span aria-hidden="true">→</span></a><a class="button button--dark-outline" href="https://wa.me/263773120310">Start a WhatsApp conversation <span aria-hidden="true">→</span></a></div></div></section>
 </main>
-
-<footer></footer>
 ```
