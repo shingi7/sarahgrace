@@ -1,70 +1,27 @@
 ---
 title: ""
-format: html
+pagetitle: "Sarah’s Story | Sarah Grace Foundation"
+description: "Read the story of Sarah Grace: a teacher, mother, and servant whose daily practice of care continues through the foundation."
+canonical-url: https://sarahgracefoundation.org/origins.html
 ---
 
 ```{=html}
-<canvas id="sparkle-canvas" class="sparkle-canvas"></canvas>
-<nav class="top-nav">
-  <div class="nav-left">
-    <div class="nav-brand">The Sarah Grace Foundation</div>
-  </div>
-  <div class="nav-right">
-    <div class="nav-links">
-      <a href="index.html">Home</a>
-      <a href="about.html">About</a>
-      <a href="origins.html">Origins</a>
-      <a href="services.html">Programs</a>
-      <a href="contact.html">Contact</a>
-    </div>
-  </div>
-  
-</nav>
-
-<main>
-  <section id="origins" class="section visible">
-    <div class="story-frame">
-      <div>
-        <img src="logo.png" alt="Sarah Grace Foundation" class="hero-logo" />
-      </div>
-      <div class="section-heading">
-        <h2>The Origins of the Sarah Grace Foundation</h2>
-      </div>
-    </div>
-
-    <div class="content-card narrative-card">
-      <h3>A Story of Legacy, Loss, and Unyielding Love</h3>
-      <p>The Sarah Grace Foundation was born out of <strong>love, courage, selflessness, and relentless service</strong>. It is not just an organization — it is a heartbeat, a continuation of a life poured out for others.</p>    
-    </div>
-
-    <div class="content-card narrative-card">
-      <h3>A Legacy That Still Breathes</h3>
-      <p><em>Sarah Grace</em> was a woman of <strong>remarkable resilience</strong>. After losing her parents and later her husband, she stood firm — <strong>raising nine children and countless others</strong> with grace, strength, and faith. She turned pain into purpose, transforming her home into a sanctuary of hope.</p>
-      <p>A teacher by profession and a servant by calling, she taught the underprivileged to bake, sew, and build sustainable skills. Her days began in prayer and ended in service. Her small home overflowed with love, feeding and sheltering dozens — the hungry, the broken, and the displaced. She sought no recognition, no reward — only the joy of seeing lives restored.</p>
-      <p><strong>That was Sarah Grace — pure in heart, fierce in compassion, steadfast in faith</strong>.</p>
-    </div>
-
-    <div class="content-card narrative-card">
-      <h3>The Fire Still Burns</h3>
-      <p>Her children have carried that fire for over three decades — quietly mentoring, feeding, and empowering others in her footsteps. <strong>But now the vision must grow</strong>. The Word says, “<strong>Write the vision and make it plain, that he may run who reads it</strong>.”</p>
-      <p>This is that vision — to expand what began in a humble home and to build a legacy that becomes a landmark for generations. The Sarah Grace Foundation unites those same hands and hearts to reach further, to heal deeper, and to restore dignity and hope to many more lives across the world.</p>
-    </div>
-
-    <div class="content-card narrative-card">
-      <h3>A Ripple Effect of Hope</h3>
-      <p>Sarah Grace never campaigned for accolades or applause. She served because she loved — because she cared — because compassion was her language. One woman ignited a ripple that still moves hearts today. One home became a wellspring of hope. One act of love continues to echo through generations.</p>
-      <p><strong>The Sarah Grace Foundation is that echo -</strong> </p>
-      <p><strong>a living answer to her call</strong>,</p>
-      <p><strong>a torch of love passed on</strong>,</p>
-      <p><strong>a reminder that one life can change the world</strong>.</p>
-    </div>
-
-    <a href="services.html" class="scroll-arrow" aria-label="Explore our programs">
-      <span class="arrow-down"></span>
-    </a>
-
+<main id="main-content" class="page-main inner-page story-page">
+  <section class="page-hero story-hero" aria-labelledby="story-title">
+    <div class="container page-hero-grid"><div><p class="eyebrow">Sarah’s Story</p><h1 id="story-title">A legacy that still breathes.</h1><p class="hero-lead">The foundation is a continuation of a life poured out for others—quietly, faithfully, and without the need for recognition.</p></div><div class="page-hero-aside story-aside"><span class="chapter-mark">The beginning</span><img src="assets/logo-hero.png" alt="Sarah Grace Foundation botanical logo" class="story-logo" width="360" height="540" loading="eager" decoding="async"><p>One life. Many lives held close.</p></div></div>
   </section>
-</main>
 
-<footer></footer>
+  <section class="story-chapters" aria-label="Sarah Grace’s story in five chapters">
+    <div class="container story-track">
+      <div class="story-thread" aria-hidden="true"><span class="thread-progress"></span></div>
+      <article class="story-chapter reveal"><div class="chapter-label"><span>Chapter 01</span><span>Love made practical</span></div><div class="chapter-copy"><h2>Love made practical.</h2><p>Sarah Grace lost her parents and later her husband. In the life that followed, care became something she practiced every day—through the people she welcomed, taught, fed, and sheltered.</p><blockquote>A legacy that still breathes.</blockquote></div></article>
+      <article class="story-chapter reveal"><div class="chapter-label"><span>Chapter 02</span><span>A home that held many</span></div><div class="chapter-copy"><h2>A home that held many.</h2><p>She raised nine children and cared for many others. Her home fed and sheltered people in need, becoming a place where people could be received with dignity and care.</p><p>One home became a wellspring of hope.</p></div></article>
+      <article class="story-chapter reveal"><div class="chapter-label"><span>Chapter 03</span><span>Skills, faith, and daily service</span></div><div class="chapter-copy"><h2>Skills, faith, and daily service.</h2><p>Sarah was a teacher. She taught underprivileged people practical skills, including baking and sewing—knowledge that could become a tool for agency and a more sustainable future.</p><blockquote>The fire still burns.</blockquote></div></article>
+      <article class="story-chapter reveal"><div class="chapter-label"><span>Chapter 04</span><span>The fire carried forward</span></div><div class="chapter-copy"><h2>The fire carried forward.</h2><p>Her children have carried the spirit of service for more than three decades. What began in a home continues in the hands and hearts of the people who knew her way of loving.</p></div></article>
+      <article class="story-chapter reveal"><div class="chapter-label"><span>Chapter 05</span><span>A ripple still moving</span></div><div class="chapter-copy"><h2>A ripple still moving.</h2><p>The Sarah Grace Foundation is intended to expand that legacy: to carry its spirit of service into opportunities for young people and into the communities that hold their futures.</p><blockquote>One act of love continues to echo through generations.</blockquote></div></article>
+    </div>
+  </section>
+
+  <section class="forest-cta" aria-labelledby="story-cta-title"><div class="container cta-inner"><p class="eyebrow eyebrow--gold">From memory to mission</p><h2 id="story-cta-title">See the work this legacy inspires.</h2><div class="action-row"><a class="button button--cream" href="services.html">Explore Programs <span aria-hidden="true">→</span></a><a class="button button--dark-outline" href="contact.html">Get involved <span aria-hidden="true">→</span></a></div></div></section>
+</main>
 ```

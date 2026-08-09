@@ -1,116 +1,51 @@
 ---
 title: ""
-format: html
+pagetitle: "Mission | Sarah Grace Foundation"
+description: "Discover the Sarah Grace Foundation’s vision, mission, and six focus areas for expanding opportunity with dignity and partnership."
+canonical-url: https://sarahgracefoundation.org/about.html
 ---
 
 ```{=html}
-<canvas id="sparkle-canvas" class="sparkle-canvas"></canvas>
-<nav class="top-nav">
-  <div class="nav-left">
-    <div class="nav-brand">The Sarah Grace Foundation</div>
-  </div>
-  <div class="nav-right">
-    <div class="nav-links">
-      <a href="index.html">Home</a>
-      <a href="about.html">About</a>
-      <a href="origins.html">Origins</a>
-      <a href="services.html">Programs</a>
-      <a href="contact.html">Contact</a>
+<main id="main-content" class="page-main inner-page mission-page">
+  <section class="page-hero" aria-labelledby="mission-title">
+    <div class="container page-hero-grid">
+      <div><p class="eyebrow">Mission</p><h1 id="mission-title">Opportunity should not be reserved for the fortunate.</h1><p class="hero-lead">The foundation exists to help young people move from being overlooked to being seen, supported, skilled, and able to shape their own futures.</p></div>
+      <div class="page-hero-aside"><span class="chapter-mark">01 / 04</span><p>Mind, body, spirit, and the places where a life takes root.</p><img src="assets/golden-thread.svg" alt="" width="800" height="360" aria-hidden="true"></div>
     </div>
-  </div>
-</nav>
-
-<main>
-  <!--
-    About section combines our purpose and origin story into a single,
-    elegantly framed content card. A scroll arrow moves visitors on
-    to the Programs & Pillars page.
-  -->
-  <section id="about" class="section visible">
-    <!-- Why We Exist -->
-    <div class="section-heading">
-      <h2>Why We Exist</h2>
-    </div>
-
-    <div class="content-card narrative-card">
-      <p>In Zimbabwe and across the world, thousands of young lives exist in the margins—held back not by lack of dreams, but by lack of opportunity. Poverty, trauma, and systemic barriers have created a cycle where potential is buried, voices are silenced, and destinies are derailed before they have even begun.</p>    
-    </div>
-
-    <div class="content-card narrative-card">
-      <p><strong>The Sarah Grace Foundation exists to rewrite that story</strong></p>    
-      <p>We are not simply a response to crisis—we are a catalyst for transformation.</p>
-    </div>
-
-    <div class="content-card narrative-card">
-      <p>We exist to create a platform where the unseen are recognized, where the overlooked are empowered, and where the underprivileged are given a real shot—a meaningful opportunity to rise, to grow, and to become.</p>    
-      <p>This is not just about giving aid. This is about giving access, agency, and a chance to become.</p>
-    </div>
-
-    <!-- Vision & Mission -->
-    <div class="section-heading">
-      <h2>Vision and Mission</h2>
-    </div>
-    <div class="foundation-grid">
-      <div class="foundation-card">
-        <h3>Our Vision</h3>
-        <p>To raise bold, purpose-driven individuals—especially from under-resourced and marginalized communities—by giving them the tools, platforms, and support to unlock their potential and become catalysts of change in their families, communities, and the world.</p>
-        <p>We envision a world where young people from all backgrounds have the chance to write their own stories, break cycles of poverty, and walk confidently in their purpose.</p>
-      </div>
-      <div class="foundation-card">
-        <h3>Our Mission</h3>
-        <p>We are committed to holistic empowerment—reaching the mind, body, and spirit of every youth we serve.</p>
-        <p>Through mentorship, education, life-skills training, and community development, we provide the scaffolding needed for them to:</p>
-        <ul class="gold-list">
-          <li><p> Recover their identity</p>
-          <li><p> Develop resilient character</p>
-          <li><p> Acquire practical, employable skills through education, sports, etc.</p>
-          <li><p> Step into purpose</p>
-          <li><p> Ignite others in return</p>
-        </ul>  
-        <p>We believe that every life we empower becomes a spark that lights another—and so we are building not just better futures, but generational ripples of transformation.</p>
-      </div>
-    </div>
-
-    <!-- Our Core Pillars -->
-    <div class="content-card narrative-card">
-      <h3>Our Core Pillars</h3>
-      <ol>
-        <li>
-          <strong>Identity &amp; Inner Healing</strong>
-          <p>We help youth discover who they are, heal from past traumas, and learn to boldly declare: <em>"I am a person of worth."</em></p>
-        </li>
-        <li>
-          <strong>Education Access &amp; Opportunity</strong>
-          <p>We sponsor school fees and provide academic essentials, ensuring the door to learning is wide open for every child regardless of their background.</p>
-        </li>
-        <li>
-          <strong>Vocational &amp; Entrepreneurial Training</strong>
-          <p>From tailoring to welding, culinary arts to digital skills we equip youth with relevant tools to earn a living, start businesses, and create sustainable futures.</p>
-        </li>
-        <li>
-          <strong>Mentorship &amp; Emotional Support</strong>
-          <p>Structured mentorship helps build confidence, emotional intelligence, and moral integrity. All core traits for true leadership and impact.</p>
-        </li>
-        <li>
-          <strong>Sports &amp; Recreation</strong>
-          <p>Programmes like soccer, ultimate frisbee, and track and field help keep youth off the streets, develop discipline, and tap into hidden athletic gifts.</p>
-        </li>
-        <li>
-          <strong>Community Rebuilding</strong>
-          <p>We transform abandoned spaces into safe learning hubs — centers of restoration, purpose, and innovation.</p>
-        </li>
-      </ol>
-    </div>
-
-    <!-- Call to action -->
-    <div class="cta-card">
-      <h2>Join Us in Spreading Joy and Empowering Generations</h2>
-    </div>
-    <a href="origins.html" class="scroll-arrow" aria-label="Read our origins">
-      <span class="arrow-down"></span>
-    </a>
   </section>
-</main>
 
-<footer></footer>
+  <section class="content-section" aria-labelledby="why-title">
+    <div class="container narrative-grid">
+      <div class="side-label"><span>Why we exist</span></div>
+      <div class="narrative-copy"><h2 id="why-title">Access can change the direction of a life.</h2><p>Poverty, trauma, and systemic barriers can make it harder for young people to access learning, support, and the chance to develop their potential. The foundation responds by making room for agency, practical tools, and meaningful opportunity.</p><p>This is a commitment to dignity and partnership: to recognize young people as people with ideas, capacity, and futures worth shaping.</p></div>
+    </div>
+  </section>
+
+  <section class="paper-deep vision-section" aria-labelledby="vision-title">
+    <div class="container vision-grid">
+      <div><p class="eyebrow">Our vision</p><h2 id="vision-title">Bold, purpose-driven people becoming catalysts of change.</h2></div>
+      <p>We envision a world where young people from all backgrounds have the chance to write their own stories, break cycles of poverty, and walk confidently in their purpose.</p>
+    </div>
+  </section>
+
+  <section class="content-section" aria-labelledby="mission-statement-title">
+    <div class="container narrative-grid">
+      <div class="side-label"><span>Our mission</span></div>
+      <div class="narrative-copy"><h2 id="mission-statement-title">A holistic foundation for becoming.</h2><p>We are committed to holistic empowerment—reaching the mind, body, and spirit of every young person we serve.</p><p>Through mentorship, education, life-skills training, and community development, we provide support for young people to:</p><ul class="clean-list"><li>recover their identity</li><li>develop resilient character</li><li>acquire practical, employable skills</li><li>step into purpose</li><li>ignite others in return</li></ul><p>Every life empowered can become a spark for another. That is how a legacy becomes a generational ripple.</p></div>
+    </div>
+  </section>
+
+  <section class="forest-band pillar-band" aria-labelledby="mission-pillars-title">
+    <div class="container"><p class="eyebrow eyebrow--gold">The work, in six directions</p><h2 id="mission-pillars-title">A whole-person approach.</h2><ol class="pillar-list pillar-list--light">
+      <li class="pillar-item"><span class="pillar-number">01</span><div><h3>Identity &amp; Inner Healing</h3><p>Helping young people recover worth, confidence, and a stronger sense of self.</p></div></li>
+      <li class="pillar-item"><span class="pillar-number">02</span><div><h3>Education Access &amp; Opportunity</h3><p>Widening the door to learning and essential academic support.</p></div></li>
+      <li class="pillar-item"><span class="pillar-number">03</span><div><h3>Vocational &amp; Entrepreneurial Training</h3><p>Building practical and employable skills for sustainable futures.</p></div></li>
+      <li class="pillar-item"><span class="pillar-number">04</span><div><h3>Mentorship &amp; Emotional Support</h3><p>Developing resilience, character, emotional intelligence, and trusted guidance.</p></div></li>
+      <li class="pillar-item"><span class="pillar-number">05</span><div><h3>Sports &amp; Recreation</h3><p>Creating structured opportunities for discipline, teamwork, joy, and talent.</p></div></li>
+      <li class="pillar-item"><span class="pillar-number">06</span><div><h3>Community Rebuilding</h3><p>Imagining neglected spaces as safe hubs for learning, restoration, and innovation.</p></div></li>
+    </ol></div>
+  </section>
+
+  <section class="forest-cta" aria-labelledby="mission-cta-title"><div class="container cta-inner"><p class="eyebrow eyebrow--gold">The thread is shared</p><h2 id="mission-cta-title">A future shaped in partnership.</h2><div class="action-row"><a class="button button--cream" href="origins.html">Read Sarah’s story <span aria-hidden="true">→</span></a><a class="button button--dark-outline" href="contact.html">Get involved <span aria-hidden="true">→</span></a></div></div></section>
+</main>
 ```
