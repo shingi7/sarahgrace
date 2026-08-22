@@ -1,27 +1,77 @@
 ---
 title: ""
-pagetitle: "Sarah’s Story | Sarah Grace Foundation"
-description: "Read the story of Sarah Grace: a teacher, mother, and servant whose daily practice of care continues through the foundation."
+pagetitle: "The woman behind the name | Sarah Grace Foundation"
+description: "Read the story of Sarah Grace: a mother, teacher, and servant whose life of faith and practical care continues through the foundation."
 canonical-url: https://sarahgracefoundation.org/origins.html
 ---
 
 ```{=html}
-<main id="main-content" class="page-main inner-page story-page">
-  <section class="page-hero story-hero" aria-labelledby="story-title">
-    <div class="container page-hero-grid"><div><p class="eyebrow">Sarah’s Story</p><h1 id="story-title">A legacy that still breathes.</h1><p class="hero-lead">The foundation is a continuation of a life poured out for others—quietly, faithfully, and without the need for recognition.</p></div><div class="page-hero-aside story-aside"><span class="chapter-mark">The beginning</span><img src="assets/logo-hero.png" alt="Sarah Grace Foundation botanical logo" class="story-logo" width="360" height="540" loading="eager" decoding="async"><p>One life. Many lives held close.</p></div></div>
+<main id="main-content" class="page-main origins-page">
+  <section class="origins-hero" aria-labelledby="origins-title" data-hero-scene>
+    <div class="origins-radiance" aria-hidden="true"></div>
+    <div class="container origins-hero-grid">
+      <div>
+        <p class="overline overline--gold">Origins · The woman behind the name</p>
+        <h1 id="origins-title">A legacy that still <em>breathes.</em></h1>
+        <p>The Sarah Grace Foundation is not an abstract name. It is the continuation of one woman’s life of faith, resilience, teaching, and relentless care.</p>
+      </div>
+      <div class="origins-mark" aria-hidden="true">
+        <span></span><span></span>
+        <img class="logo-lockup logo-lockup--hero" src="assets/logo-lockup.png" alt="" width="360" height="266" fetchpriority="high" decoding="async">
+      </div>
+    </div>
+    <div class="container origins-intro-line"><span>1920s—Legacy</span><i></i><span>One life · many lives held close</span></div>
   </section>
 
-  <section class="story-chapters" aria-label="Sarah Grace’s story in five chapters">
-    <div class="container story-track">
-      <div class="story-thread" aria-hidden="true"><span class="thread-progress"></span></div>
-      <article class="story-chapter reveal"><div class="chapter-label"><span>Chapter 01</span><span>Love made practical</span></div><div class="chapter-copy"><h2>Love made practical.</h2><p>Sarah Grace lost her parents and later her husband. In the life that followed, care became something she practiced every day—through the people she welcomed, taught, fed, and sheltered.</p><blockquote>A legacy that still breathes.</blockquote></div></article>
-      <article class="story-chapter reveal"><div class="chapter-label"><span>Chapter 02</span><span>A home that held many</span></div><div class="chapter-copy"><h2>A home that held many.</h2><p>She raised nine children and cared for many others. Her home fed and sheltered people in need, becoming a place where people could be received with dignity and care.</p><p>One home became a wellspring of hope.</p></div></article>
-      <article class="story-chapter reveal"><div class="chapter-label"><span>Chapter 03</span><span>Skills, faith, and daily service</span></div><div class="chapter-copy"><h2>Skills, faith, and daily service.</h2><p>Sarah was a teacher. She taught underprivileged people practical skills, including baking and sewing—knowledge that could become a tool for agency and a more sustainable future.</p><blockquote>The fire still burns.</blockquote></div></article>
-      <article class="story-chapter reveal"><div class="chapter-label"><span>Chapter 04</span><span>The fire carried forward</span></div><div class="chapter-copy"><h2>The fire carried forward.</h2><p>Her children have carried the spirit of service for more than three decades. What began in a home continues in the hands and hearts of the people who knew her way of loving.</p></div></article>
-      <article class="story-chapter reveal"><div class="chapter-label"><span>Chapter 05</span><span>A ripple still moving</span></div><div class="chapter-copy"><h2>A ripple still moving.</h2><p>The Sarah Grace Foundation is intended to expand that legacy: to carry its spirit of service into opportunities for young people and into the communities that hold their futures.</p><blockquote>One act of love continues to echo through generations.</blockquote></div></article>
+  <section class="story-experience" aria-label="The life and legacy of Sarah Grace">
+    <div class="container story-layout">
+      <aside class="story-sticky" aria-hidden="true">
+        <p>The<br>golden<br><em>thread</em></p>
+        <div class="story-progress"><span data-story-progress></span></div>
+      <img class="logo-lockup logo-lockup--story" src="assets/logo-lockup.png" alt="" width="360" height="266" loading="lazy" decoding="async">
+      </aside>
+      <div class="story-chapters">
+        <article class="story-chapter" data-story-chapter data-reveal>
+          <header><span>Chapter 01</span><span>Resilience</span></header>
+          <h2>She stood firm.</h2>
+          <p>After losing her parents and later her husband, Sarah Grace raised nine children and cared for many others. Hardship did not close her heart; it deepened her resolve to make room for people who needed refuge.</p>
+          <blockquote>Love became something she practiced every day.</blockquote>
+        </article>
+        <article class="story-chapter" data-story-chapter data-reveal>
+          <header><span>Chapter 02</span><span>Sanctuary</span></header>
+          <h2>Her home held more than a family.</h2>
+          <p>People who were hungry, displaced, or simply in need of care found food, shelter, and dignity in her small home. It overflowed not because it was large, but because her welcome was.</p>
+          <blockquote>One home became a wellspring of hope.</blockquote>
+        </article>
+        <article class="story-chapter" data-story-chapter data-reveal>
+          <header><span>Chapter 03</span><span>Knowledge</span></header>
+          <h2>She taught people to build.</h2>
+          <p>A teacher by profession and a servant by calling, Sarah Grace taught underprivileged people practical skills—including baking and sewing—that could become tools for agency and a more sustainable future.</p>
+        </article>
+        <article class="story-chapter" data-story-chapter data-reveal>
+          <header><span>Chapter 04</span><span>Faith</span></header>
+          <h2>Prayer began the day. Service completed it.</h2>
+          <p>Her faith was not merely spoken. It appeared in meals, lessons, open doors, patient guidance, and the quiet insistence that every person deserved to be treated as someone of value.</p>
+          <blockquote>Pure in heart. Fierce in compassion. Steadfast in faith.</blockquote>
+        </article>
+        <article class="story-chapter" data-story-chapter data-reveal>
+          <header><span>Chapter 05</span><span>Continuation</span></header>
+          <h2>The fire still burns.</h2>
+          <p>Her children carried that spirit of service for more than three decades. The foundation gives that family legacy a wider vessel—one capable of reaching farther while remaining rooted in Sarah Grace’s way of loving.</p>
+          <blockquote>One act of love continues to echo through generations.</blockquote>
+        </article>
+      </div>
     </div>
   </section>
 
-  <section class="forest-cta" aria-labelledby="story-cta-title"><div class="container cta-inner"><p class="eyebrow eyebrow--gold">From memory to mission</p><h2 id="story-cta-title">See the work this legacy inspires.</h2><div class="action-row"><a class="button button--cream" href="services.html">Explore Programs <span aria-hidden="true">→</span></a><a class="button button--dark-outline" href="contact.html">Get involved <span aria-hidden="true">→</span></a></div></div></section>
+  <section class="origins-finale" aria-labelledby="finale-title">
+    <div class="finale-rings" aria-hidden="true"><span></span><span></span><span></span></div>
+    <div class="container origins-finale-stage">
+      <p class="overline overline--gold">Her life is the beginning, not the ending</p>
+      <h2 id="finale-title">One life can<br><em>change the world.</em></h2>
+      <p>The Sarah Grace Foundation is that echo—a torch of love passed on.</p>
+      <div class="action-row"><a class="light-button" href="services.html">See the work ahead <span aria-hidden="true">↗</span></a><a class="ghost-button" href="mailto:info@sarahgracefoundation.org">Carry the light <span aria-hidden="true">→</span></a></div>
+    </div>
+  </section>
 </main>
 ```
