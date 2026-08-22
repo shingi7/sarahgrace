@@ -1,128 +1,130 @@
 ---
-title: ""
-pagetitle: "One life can ignite generations | Sarah Grace Foundation"
-description: "The Sarah Grace Foundation expands opportunity, dignity, and belonging for young people in Zimbabwe, carrying a legacy of service into the future."
+title: "A legacy of light."
+pagetitle: "A living legacy of light | Sarah Grace Foundation"
+description: "The Sarah Grace Foundation carries one woman’s legacy of faith and practical care into opportunity for young people and communities in Zimbabwe."
 canonical-url: https://sarahgracefoundation.org/
 ---
 
 ```{=html}
 <main id="main-content" class="page-main home-page">
-  <section class="home-hero" aria-labelledby="home-title">
-    <div class="container hero-grid">
-      <div class="hero-copy">
-        <p class="eyebrow">A living legacy of love</p>
-        <h1 id="home-title" class="display-title">One life can ignite generations.</h1>
-        <p class="hero-lead">The Sarah Grace Foundation expands opportunity, dignity, and belonging for young people in Zimbabwe—carrying a legacy of service into the future.</p>
+  <section class="sanctuary-hero" aria-labelledby="home-title" data-hero-scene>
+    <div class="hero-sky" aria-hidden="true">
+      <span class="aurora aurora--one"></span>
+      <span class="aurora aurora--two"></span>
+      <span class="halo halo--outer"></span>
+      <span class="halo halo--inner"></span>
+    </div>
+    <div class="hero-orbit" aria-hidden="true" data-parallax="0.35">
+      <span class="orbit orbit--one"></span>
+      <span class="orbit orbit--two"></span>
+      <img class="logo-lockup logo-lockup--hero" src="assets/logo-lockup.png" alt="" width="360" height="266" fetchpriority="high" decoding="async">
+    </div>
+    <div class="container hero-stage">
+      <p class="hero-kicker" data-reveal>In memory of Sarah Grace <span></span> A life poured out for others</p>
+      <div class="hero-title-wrap">
+        <div id="home-title" class="hero-title" role="heading" aria-level="1" aria-label="A legacy of light.">
+          <span class="hero-title__a">A legacy</span>
+          <span class="hero-title__b">of <em>light.</em></span>
+        </div>
+      </div>
+      <div class="hero-intro" data-reveal>
+        <p>From one woman’s home in Zimbabwe, a spirit of care continues—opening doors, restoring dignity, and helping young people become.</p>
         <div class="action-row">
-          <a class="button button--forest" href="about.html">Explore our mission <span aria-hidden="true">→</span></a>
-          <a class="button button--outline" href="contact.html">Partner with us <span aria-hidden="true">→</span></a>
+          <a class="light-button" href="origins.html">Enter her story <span aria-hidden="true">↗</span></a>
+          <a class="ghost-button" href="mailto:info@sarahgracefoundation.org">Stand with us <span aria-hidden="true">→</span></a>
         </div>
       </div>
-      <div class="hero-art" aria-label="Sarah Grace Foundation logo and Golden Thread artwork">
-        <div class="hero-logo-wrap">
-          <img src="assets/logo-hero.png" alt="Sarah Grace Foundation botanical logo" class="hero-logo" width="360" height="540" fetchpriority="high" decoding="async">
-          <span class="logo-caption">Service, carried forward</span>
-        </div>
-        <img class="hero-thread" src="assets/golden-thread.svg" alt="" width="800" height="360" aria-hidden="true">
-      </div>
+      <div class="hero-scroll" aria-hidden="true"><span></span>Scroll to follow the golden thread</div>
     </div>
-    <div class="container hero-footnote">
-      <span class="chapter-mark">01</span>
-      <span>A story of service, made visible</span>
-      <span class="rule" aria-hidden="true"></span>
-      <a href="#manifesto">Follow the thread <span aria-hidden="true">↓</span></a>
+    <div class="hero-manifesto" aria-label="Ignite Purpose. Awaken Hope. Empower Lives. Transform Generations.">
+      <span>Ignite Purpose</span><i></i><span>Awaken Hope</span><i></i><span>Empower Lives</span><i></i><span>Transform Generations</span>
     </div>
   </section>
 
-  <section id="manifesto" class="forest-band" aria-labelledby="manifesto-title">
-    <div class="container manifesto-grid">
-      <p class="eyebrow eyebrow--gold">The reason we begin</p>
-      <div>
-        <h2 id="manifesto-title" class="statement">Seen. Supported. Equipped to become.</h2>
-        <p>Too many young people are held back not by a lack of dreams, but by a lack of access, support, and opportunity. The foundation exists to help the overlooked recover agency, develop practical tools, and move toward a future they can shape.</p>
+  <section class="prologue section-light" aria-labelledby="prologue-title">
+    <div class="container prologue-grid">
+      <div class="section-index" aria-hidden="true"><span>01</span><i></i><span>Legacy</span></div>
+      <div class="prologue-copy" data-reveal>
+        <p class="overline">The woman behind the name</p>
+        <h2 id="prologue-title">Her home became a sanctuary.<br><em>Her love became a movement.</em></h2>
+        <p class="lead-copy">Sarah Grace raised nine children and welcomed many more. She taught, fed, sheltered, prayed, and turned practical skills into pathways toward dignity.</p>
       </div>
-      <div class="thread-note"><span class="thread-dot" aria-hidden="true"></span><span>Every chapter begins with a person’s worth.</span></div>
-    </div>
-  </section>
-
-  <section class="content-section" aria-labelledby="pathways-title">
-    <div class="container">
-      <div class="section-intro section-intro--split">
-        <div>
-          <p class="eyebrow">Six pathways</p>
-          <h2 id="pathways-title">Opportunity has more than one doorway.</h2>
-        </div>
-        <p>The foundation’s work is designed to meet the whole person: identity, learning, skills, trusted guidance, movement, and the places a community shares.</p>
-      </div>
-      <ol class="pillar-list">
-        <li class="pillar-item reveal">
-          <span class="pillar-number">01</span>
-          <div><h3>Identity &amp; Inner Healing</h3><p>Helping young people recover worth, confidence, and a stronger sense of self.</p></div>
-        </li>
-        <li class="pillar-item reveal">
-          <span class="pillar-number">02</span>
-          <div><h3>Education Access &amp; Opportunity</h3><p>Widening the door to learning and essential academic support.</p></div>
-        </li>
-        <li class="pillar-item reveal">
-          <span class="pillar-number">03</span>
-          <div><h3>Vocational &amp; Entrepreneurial Training</h3><p>Building practical and employable skills for sustainable futures.</p></div>
-        </li>
-        <li class="pillar-item reveal">
-          <span class="pillar-number">04</span>
-          <div><h3>Mentorship &amp; Emotional Support</h3><p>Developing resilience, character, emotional intelligence, and trusted guidance.</p></div>
-        </li>
-        <li class="pillar-item reveal">
-          <span class="pillar-number">05</span>
-          <div><h3>Sports &amp; Recreation</h3><p>Creating structured opportunities for discipline, teamwork, joy, and talent.</p></div>
-        </li>
-        <li class="pillar-item reveal">
-          <span class="pillar-number">06</span>
-          <div><h3>Community Rebuilding</h3><p>Imagining neglected spaces as safe hubs for learning, restoration, and innovation.</p></div>
-        </li>
-      </ol>
-      <p class="section-link"><a href="services.html">See all program focus areas <span aria-hidden="true">↗</span></a></p>
-    </div>
-  </section>
-
-  <section class="story-preview paper-deep" aria-labelledby="story-preview-title">
-    <div class="container story-preview-grid">
-      <div class="story-preview-mark" aria-hidden="true"><span>02</span><img src="assets/golden-thread.svg" alt="" width="800" height="360"></div>
-      <div>
-        <p class="eyebrow">The woman behind the name</p>
-        <h2 id="story-preview-title">Her home became a sanctuary. Her service became a legacy.</h2>
-        <p>Sarah Grace endured profound loss, raised nine children and welcomed many others, worked as a teacher, taught practical skills such as baking and sewing, and made service a daily practice.</p>
+      <aside class="prologue-quote" data-reveal>
+        <span class="quote-mark" aria-hidden="true">“</span>
         <blockquote>One home became a wellspring of hope.</blockquote>
-        <a class="text-link" href="origins.html">Read Sarah’s story <span aria-hidden="true">↗</span></a>
+        <a class="line-link" href="origins.html">Discover Sarah Grace <span aria-hidden="true">↗</span></a>
+      </aside>
+    </div>
+    <div class="container legacy-sequence" aria-label="How one life becomes a generational legacy">
+      <div data-reveal><span>01</span><strong>One woman</strong><p>A life grounded in faith and service.</p></div>
+      <div data-reveal><span>02</span><strong>One home</strong><p>A refuge for children and neighbors.</p></div>
+      <div data-reveal><span>03</span><strong>Many lives</strong><p>Care transformed into skills and confidence.</p></div>
+      <div data-reveal><span>04</span><strong>Generations</strong><p>A golden thread carried into the future.</p></div>
+    </div>
+  </section>
+
+  <section class="purpose-section section-forest" aria-labelledby="purpose-title">
+    <div class="purpose-glow" aria-hidden="true"></div>
+    <div class="container purpose-heading">
+      <div class="section-index section-index--light" aria-hidden="true"><span>02</span><i></i><span>Purpose</span></div>
+      <div data-reveal>
+        <p class="overline overline--gold">Why we exist</p>
+        <h2 id="purpose-title">Potential is everywhere.<br><em>Opportunity is not.</em></h2>
+      </div>
+      <p class="purpose-deck" data-reveal>We create room for young people to be seen, supported, equipped, and trusted to shape their own futures.</p>
+    </div>
+    <div class="container pathway-mosaic">
+      <article class="pathway pathway--wide" data-reveal>
+        <span class="pathway-no">01</span><div><h3>Identity &amp; inner healing</h3><p>Helping young people recover worth, confidence, and a stronger sense of self.</p></div><i aria-hidden="true">✦</i>
+      </article>
+      <article class="pathway" data-reveal>
+        <span class="pathway-no">02</span><div><h3>Education access</h3><p>Widening the door to learning and essential academic support.</p></div><i aria-hidden="true">✦</i>
+      </article>
+      <article class="pathway" data-reveal>
+        <span class="pathway-no">03</span><div><h3>Practical skills</h3><p>Building employable and entrepreneurial capabilities for sustainable futures.</p></div><i aria-hidden="true">✦</i>
+      </article>
+      <article class="pathway pathway--wide" data-reveal>
+        <span class="pathway-no">04</span><div><h3>Mentorship &amp; emotional support</h3><p>Creating trusted relationships that develop resilience, character, and courage.</p></div><i aria-hidden="true">✦</i>
+      </article>
+      <article class="pathway pathway--wide" data-reveal>
+        <span class="pathway-no">05</span><div><h3>Sports &amp; recreation</h3><p>Making space for discipline, teamwork, joy, and hidden athletic gifts.</p></div><i aria-hidden="true">✦</i>
+      </article>
+      <article class="pathway" data-reveal>
+        <span class="pathway-no">06</span><div><h3>Community rebuilding</h3><p>Reimagining shared spaces as safe hubs for restoration and opportunity.</p></div><i aria-hidden="true">✦</i>
+      </article>
+    </div>
+    <div class="container purpose-link"><a class="light-button" href="about.html">Explore our mission <span aria-hidden="true">↗</span></a></div>
+  </section>
+
+  <section class="campaign-section section-sand" aria-labelledby="campaign-title">
+    <div class="campaign-year" aria-hidden="true">2026</div>
+    <div class="container campaign-grid">
+      <div class="campaign-title-block" data-reveal>
+        <p class="overline">Community Care Drive · 2026</p>
+        <span class="status-pill"><i></i> Building the campaign now</span>
+        <h2 id="campaign-title">Care you can<br><em>hold in your hands.</em></h2>
+      </div>
+      <div class="campaign-copy" data-reveal>
+        <p class="lead-copy">The foundation is preparing a 2026 collection of food staples, quality clothing, and practical essentials for children and families in Zimbabwe.</p>
+        <p>This campaign follows Sarah Grace’s example: begin with what is needed, bring what you have, and make dignity visible in the details. Dates, locations, and verified outcomes will be published as they are confirmed.</p>
+        <a class="line-link" href="services.html#community-care-2026">See the 2026 campaign <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="care-cards" aria-label="Planned 2026 collection areas">
+        <div data-reveal><span>01</span><strong>Food</strong><p>Nutritious staples for households.</p></div>
+        <div data-reveal><span>02</span><strong>Clothing</strong><p>Quality garments offered with dignity.</p></div>
+        <div data-reveal><span>03</span><strong>Essentials</strong><p>Practical items for daily life and learning.</p></div>
       </div>
     </div>
   </section>
 
-  <section class="content-section" aria-labelledby="stand-title">
-    <div class="container">
-      <div class="section-intro section-intro--split">
-        <div><p class="eyebrow">Ways to stand with the foundation</p><h2 id="stand-title">Bring what you have.</h2></div>
-        <p>Participation starts with a direct, honest conversation about what is useful now.</p>
-      </div>
-      <div class="invitation-grid">
-        <a class="invitation" href="contact.html"><span class="invitation-index">A</span><h3>Support a priority</h3><p>Contact the foundation to learn what current programs or material needs require support.</p><span class="invitation-arrow" aria-hidden="true">→</span></a>
-        <a class="invitation" href="contact.html"><span class="invitation-index">B</span><h3>Partner as an organization</h3><p>Explore collaboration as a school, community group, business, faith community, or professional network.</p><span class="invitation-arrow" aria-hidden="true">→</span></a>
-        <a class="invitation" href="contact.html"><span class="invitation-index">C</span><h3>Share time or expertise</h3><p>Offer mentorship, training, program support, or practical skills through a direct conversation.</p><span class="invitation-arrow" aria-hidden="true">→</span></a>
-      </div>
-    </div>
-  </section>
-
-  <section class="archive-preview" aria-labelledby="archive-preview-title">
-    <div class="container archive-preview-grid">
-      <div><p class="eyebrow">From the archive</p><h2 id="archive-preview-title">Year-End Love Drive 2025</h2><p class="archive-meta">Bulawayo · 13 December 2025 · published target: 100–200 school-aged children</p></div>
-      <div><p>A published plan centered on food, school supplies, recreation, encouragement, and community. Verified outcomes are not yet published on the site.</p><a class="text-link" href="services.html">Read the archived plan <span aria-hidden="true">↗</span></a></div>
-    </div>
-  </section>
-
-  <section class="forest-cta" aria-labelledby="home-cta-title">
-    <div class="container cta-inner">
-      <p class="eyebrow eyebrow--gold">The thread continues with you</p>
-      <h2 id="home-cta-title">Help carry the light forward.</h2>
-      <div class="action-row"><a class="button button--cream" href="mailto:info@sarahgracefoundation.org">Email the foundation <span aria-hidden="true">→</span></a><a class="button button--dark-outline" href="contact.html">WhatsApp / Get involved <span aria-hidden="true">→</span></a></div>
+  <section class="invitation-section" aria-labelledby="invitation-title">
+    <div class="invitation-light" aria-hidden="true"></div>
+    <div class="container invitation-stage">
+      <img class="logo-lockup logo-lockup--invitation" src="assets/logo-lockup.png" alt="" width="360" height="266" loading="lazy" decoding="async" aria-hidden="true">
+      <p class="overline overline--gold">The thread continues with you</p>
+      <h2 id="invitation-title">Bring what you have.<br><em>Help a life become.</em></h2>
+      <p>Partnership begins with one direct, honest conversation.</p>
+      <a class="light-button" href="mailto:info@sarahgracefoundation.org">Email the foundation <span aria-hidden="true">↗</span></a>
     </div>
   </section>
 </main>

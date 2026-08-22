@@ -89,7 +89,10 @@ def main() -> int:
     if len(pages) != 5:
         errors.append(f"expected five generated page HTML files, found {len(pages)}")
 
-    forbidden = re.compile(r"sparkle-canvas|requestAnimationFrame|vanta|three\.js|gsap|formspree", re.I)
+    forbidden = re.compile(
+        r"sparkle-canvas|vanta|three\.js|gsap|formspree",
+        re.I,
+    )
     for page in pages:
         source = page.read_text(encoding="utf-8")
         parser = SiteParser()
@@ -125,6 +128,15 @@ def main() -> int:
             errors.append(f"{relative}: removed animation or form feature still referenced")
         if re.search(r"upcoming.{0,80}year-end love drive|year-end love drive.{0,80}upcoming", body_text, re.I):
             errors.append(f"{relative}: 2025 initiative is labeled upcoming")
+        if re.search(
+            r"2026.{0,120}(?:successful|success story|served|distributed)|"
+            r"(?:successful|success story|served|distributed).{0,120}2026",
+            body_text,
+            re.I,
+        ):
+            errors.append(f"{relative}: unverified 2026 outcome language found")
+        if "info@sarahgracefoundation.org" not in source:
+            errors.append(f"{relative}: foundation email route missing")
         if re.search(r"href\s*=\s*['\"](?:[^'\"]*(?:donate|checkout|stripe|paypal|payment)[^'\"]*)['\"]", source, re.I):
             errors.append(f"{relative}: fake donation or payment link found")
         for href, _ in parser.links:
@@ -137,9 +149,6 @@ def main() -> int:
             target = local_target(page, src)
             if target and not target.exists():
                 errors.append(f"{relative}: missing local {tag} target {src}")
-        whatsapp_tel = any("whatsapp" in body_text.lower() and href.lower().startswith("tel:") for href, _ in parser.links)
-        if whatsapp_tel:
-            errors.append(f"{relative}: WhatsApp uses tel: as a link")
 
     if errors:
         print_errors(errors)

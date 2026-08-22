@@ -17,12 +17,14 @@ project:
     - assets/head.html
     - assets/golden-thread.svg
     - assets/logo-hero.png
+    - assets/brand-mark.png
+    - assets/logo-lockup.png
     - assets/favicon.png
 
 website:
   title: "Sarah Grace Foundation"
   site-url: https://sarahgracefoundation.org
-  description: "The Sarah Grace Foundation carries a legacy of service forward through opportunity, dignity, and belonging for young people in Zimbabwe."
+  description: "The Sarah Grace Foundation carries one woman’s legacy of faith and practical care into opportunity for young people and communities in Zimbabwe."
   image: assets/logo-hero.png
   favicon: assets/favicon.png
   open-graph: true
