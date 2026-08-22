@@ -1,51 +1,91 @@
 ---
 title: ""
-pagetitle: "Mission | Sarah Grace Foundation"
-description: "Discover the Sarah Grace Foundation’s vision, mission, and six focus areas for expanding opportunity with dignity and partnership."
+pagetitle: "Why we exist | Sarah Grace Foundation"
+description: "Discover the Sarah Grace Foundation’s vision, mission, and six pathways for helping young people become."
 canonical-url: https://sarahgracefoundation.org/about.html
 ---
 
 ```{=html}
-<main id="main-content" class="page-main inner-page mission-page">
-  <section class="page-hero" aria-labelledby="mission-title">
-    <div class="container page-hero-grid">
-      <div><p class="eyebrow">Mission</p><h1 id="mission-title">Opportunity should not be reserved for the fortunate.</h1><p class="hero-lead">The foundation exists to help young people move from being overlooked to being seen, supported, skilled, and able to shape their own futures.</p></div>
-      <div class="page-hero-aside"><span class="chapter-mark">01 / 04</span><p>Mind, body, spirit, and the places where a life takes root.</p><img src="assets/golden-thread.svg" alt="" width="800" height="360" aria-hidden="true"></div>
+<main id="main-content" class="page-main inner-page">
+  <section class="inner-hero inner-hero--light" aria-labelledby="about-title">
+    <div class="inner-hero-word" aria-hidden="true">PURPOSE</div>
+    <div class="container inner-hero-grid">
+      <div>
+        <p class="overline">About the foundation · 01</p>
+        <h1 id="about-title">Opportunity should not be reserved for the <em>fortunate.</em></h1>
+      </div>
+      <div class="inner-hero-deck">
+        <p>We exist to help young people move from being overlooked to being seen, supported, skilled, and able to shape their own futures.</p>
+        <a class="line-link" href="#mission">Follow our purpose <span aria-hidden="true">↓</span></a>
+      </div>
     </div>
   </section>
 
-  <section class="content-section" aria-labelledby="why-title">
-    <div class="container narrative-grid">
-      <div class="side-label"><span>Why we exist</span></div>
-      <div class="narrative-copy"><h2 id="why-title">Access can change the direction of a life.</h2><p>Poverty, trauma, and systemic barriers can make it harder for young people to access learning, support, and the chance to develop their potential. The foundation responds by making room for agency, practical tools, and meaningful opportunity.</p><p>This is a commitment to dignity and partnership: to recognize young people as people with ideas, capacity, and futures worth shaping.</p></div>
+  <section id="mission" class="editorial-section section-light" aria-labelledby="why-title">
+    <div class="container editorial-grid">
+      <div class="section-index" aria-hidden="true"><span>01</span><i></i><span>Why</span></div>
+      <div data-reveal>
+        <p class="overline">Why we exist</p>
+        <h2 id="why-title">Access can change the direction of a life.</h2>
+      </div>
+      <div class="editorial-copy" data-reveal>
+        <p class="lead-copy">Poverty, trauma, and systemic barriers can place possibility out of reach long before a young person has the chance to discover what they can become.</p>
+        <p>The foundation responds by creating room for agency, practical tools, trusted relationships, and meaningful opportunity. This is not aid without relationship. It is a commitment to dignity and partnership.</p>
+      </div>
     </div>
   </section>
 
-  <section class="paper-deep vision-section" aria-labelledby="vision-title">
-    <div class="container vision-grid">
-      <div><p class="eyebrow">Our vision</p><h2 id="vision-title">Bold, purpose-driven people becoming catalysts of change.</h2></div>
-      <p>We envision a world where young people from all backgrounds have the chance to write their own stories, break cycles of poverty, and walk confidently in their purpose.</p>
+  <section class="vision-panel section-forest" aria-labelledby="vision-title">
+    <div class="container vision-stage">
+      <div class="vision-number" aria-hidden="true">02</div>
+      <div data-reveal>
+        <p class="overline overline--gold">Our vision</p>
+        <h2 id="vision-title">Young people writing their own stories—and becoming catalysts of change.</h2>
+      </div>
+      <p data-reveal>We envision a world where background does not determine possibility, and where young people can break cycles of poverty and walk confidently in their purpose.</p>
     </div>
   </section>
 
-  <section class="content-section" aria-labelledby="mission-statement-title">
-    <div class="container narrative-grid">
-      <div class="side-label"><span>Our mission</span></div>
-      <div class="narrative-copy"><h2 id="mission-statement-title">A holistic foundation for becoming.</h2><p>We are committed to holistic empowerment—reaching the mind, body, and spirit of every young person we serve.</p><p>Through mentorship, education, life-skills training, and community development, we provide support for young people to:</p><ul class="clean-list"><li>recover their identity</li><li>develop resilient character</li><li>acquire practical, employable skills</li><li>step into purpose</li><li>ignite others in return</li></ul><p>Every life empowered can become a spark for another. That is how a legacy becomes a generational ripple.</p></div>
+  <section class="mission-section section-sand" aria-labelledby="mission-title">
+    <div class="container mission-grid">
+      <div class="mission-sticky" data-reveal>
+        <p class="overline">Our mission</p>
+        <h2 id="mission-title">Support the whole person.</h2>
+        <p>Mind. Body. Spirit. Skills. Relationships. Place.</p>
+      </div>
+      <ol class="mission-outcomes">
+        <li data-reveal><span>01</span><div><strong>Recover identity</strong><p>Recognize inherent worth and heal from experiences that have diminished it.</p></div></li>
+        <li data-reveal><span>02</span><div><strong>Build resilient character</strong><p>Develop courage, discipline, emotional intelligence, and trusted support.</p></div></li>
+        <li data-reveal><span>03</span><div><strong>Acquire practical skills</strong><p>Connect education, sport, enterprise, and vocational learning to real possibility.</p></div></li>
+        <li data-reveal><span>04</span><div><strong>Step into purpose</strong><p>Create the confidence and access needed to shape a self-directed future.</p></div></li>
+        <li data-reveal><span>05</span><div><strong>Ignite others</strong><p>Let one empowered life become a source of possibility for another.</p></div></li>
+      </ol>
     </div>
   </section>
 
-  <section class="forest-band pillar-band" aria-labelledby="mission-pillars-title">
-    <div class="container"><p class="eyebrow eyebrow--gold">The work, in six directions</p><h2 id="mission-pillars-title">A whole-person approach.</h2><ol class="pillar-list pillar-list--light">
-      <li class="pillar-item"><span class="pillar-number">01</span><div><h3>Identity &amp; Inner Healing</h3><p>Helping young people recover worth, confidence, and a stronger sense of self.</p></div></li>
-      <li class="pillar-item"><span class="pillar-number">02</span><div><h3>Education Access &amp; Opportunity</h3><p>Widening the door to learning and essential academic support.</p></div></li>
-      <li class="pillar-item"><span class="pillar-number">03</span><div><h3>Vocational &amp; Entrepreneurial Training</h3><p>Building practical and employable skills for sustainable futures.</p></div></li>
-      <li class="pillar-item"><span class="pillar-number">04</span><div><h3>Mentorship &amp; Emotional Support</h3><p>Developing resilience, character, emotional intelligence, and trusted guidance.</p></div></li>
-      <li class="pillar-item"><span class="pillar-number">05</span><div><h3>Sports &amp; Recreation</h3><p>Creating structured opportunities for discipline, teamwork, joy, and talent.</p></div></li>
-      <li class="pillar-item"><span class="pillar-number">06</span><div><h3>Community Rebuilding</h3><p>Imagining neglected spaces as safe hubs for learning, restoration, and innovation.</p></div></li>
-    </ol></div>
+  <section class="pillars-section section-light" aria-labelledby="pillars-title">
+    <div class="container">
+      <div class="section-heading" data-reveal>
+        <p class="overline">Six pathways</p>
+        <h2 id="pillars-title">Many doors.<br><em>One belief in human possibility.</em></h2>
+      </div>
+      <div class="pillar-orbit">
+        <article data-reveal><span>01</span><h3>Identity &amp; Inner Healing</h3><p>Worth, confidence, restoration.</p></article>
+        <article data-reveal><span>02</span><h3>Education Access</h3><p>Learning, essentials, opportunity.</p></article>
+        <article data-reveal><span>03</span><h3>Vocational Training</h3><p>Skills, enterprise, sustainable futures.</p></article>
+        <article data-reveal><span>04</span><h3>Mentorship</h3><p>Guidance, resilience, character.</p></article>
+        <article data-reveal><span>05</span><h3>Sports &amp; Recreation</h3><p>Joy, teamwork, discipline.</p></article>
+        <article data-reveal><span>06</span><h3>Community Rebuilding</h3><p>Safe spaces, restoration, belonging.</p></article>
+      </div>
+    </div>
   </section>
 
-  <section class="forest-cta" aria-labelledby="mission-cta-title"><div class="container cta-inner"><p class="eyebrow eyebrow--gold">The thread is shared</p><h2 id="mission-cta-title">A future shaped in partnership.</h2><div class="action-row"><a class="button button--cream" href="origins.html">Read Sarah’s story <span aria-hidden="true">→</span></a><a class="button button--dark-outline" href="contact.html">Get involved <span aria-hidden="true">→</span></a></div></div></section>
+  <section class="email-cta section-forest" aria-labelledby="about-cta">
+    <div class="container email-cta-grid">
+      <p class="overline overline--gold">A conversation can begin the work</p>
+      <h2 id="about-cta">Bring your time, wisdom, or partnership.</h2>
+      <a class="light-button" href="mailto:info@sarahgracefoundation.org">Email the foundation <span aria-hidden="true">↗</span></a>
+    </div>
+  </section>
 </main>
 ```
